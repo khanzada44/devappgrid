@@ -29,8 +29,129 @@ import {
 } from "../../../../utils/data";
 import { useRouter } from "next/navigation";
 
-import { healthcareFeatures, bottomFeatures, services } from "./data";
+import { healthcareFeatures, services } from "./data";
 import Image from "next/image";
+
+// Images data files se aati hain, text yahan hai
+const imageAt = (list, i) => list[i % list.length]?.image;
+
+const platformFeatures = [
+  {
+    title: "Custom Social Networking Platforms",
+    description:
+      "We create social networking platforms from scratch with your business idea, target audience, and community needs in mind. From how users connect through following, friend requests, and groups to the content they see in their feed, every feature is planned around the way you want your platform to work. We also design a unique interface that matches your brand image and is easy to use.",
+  },
+  {
+    title: "Onboarding, Profiles & Follow System",
+    description:
+      "Our developers configure email, phone, and social logins, ask for members’ interests at signup, and suggest who to follow. Members choose whether to make their profiles public or private.",
+  },
+  {
+    title: "Real-Time Chat and Member Protection",
+    description:
+      "We implement direct messages and group chat with typing indicators and read receipts. If somebody goes too far, members can block or report that person.",
+  },
+  {
+    title: "Posts, Stories, Short Videos, and Reactions",
+    description:
+      "We engineer photo and video uploads, stories, short-video feeds, likes, comments, shares, hashtags, and @mentions to make every post a discussion starter.",
+  },
+  {
+    title: "Feeds and Streaming Media",
+    description:
+      "Photos and videos are heavy on feeds and can slow down the experience for people who are scrolling. We optimize media and use caching techniques to keep feeds running smoothly.",
+  },
+];
+
+const featureSlides = [
+  {
+    title: "User Profiles and Account Management",
+    description:
+      "We develop profile systems that give users a personal space to represent themselves and manage their social presence. Our developers create easy-to-use account features where members can update their information, manage preferences, and control how others view their profiles.",
+    points: [
+      "Custom User Profiles: Add profile photos, bios, interests, personal details, and other information relevant to your platform.",
+      "Account Registration and Login: Develop secure sign-up and login flows with options such as email, phone number, and social login.",
+      "Privacy Settings: Allow users to manage profile visibility, control who can contact them, and set their account preferences.",
+      "Profile Verification: Implement verification options to help users identify authentic profiles and build trust within the community.",
+    ],
+  },
+  {
+    title: "Content Creation and Sharing",
+    description:
+      "Give users the tools to express themselves and share content with their communities. Our developers build content-sharing functionality that supports different media formats and makes publishing, browsing, and interacting with posts straightforward.",
+    points: [
+      "Post and Media Uploads: Enable users to publish text, photos, videos, stories, and other supported content.",
+      "Interactive Feed Development: Create personalized feeds that display posts, updates, and content based on the platform’s requirements.",
+      "Likes, Comments, and Reactions: Add interaction options so users can respond to posts, share opinions, and engage with other members.",
+      "Content Editing and Management: Let users edit or delete their posts while providing suitable controls for managing published content.",
+    ],
+  },
+  {
+    title: "Real-Time Communication and Social Interaction",
+    description:
+      "Make communication a central part of your social networking application with features that help users stay connected. We develop messaging and interaction systems that allow members to communicate privately, receive updates, and maintain conversations within the app.",
+    points: [
+      "One-to-One Messaging: Develop private chat functionality for direct conversations between users.",
+      "Group Chats: Allow multiple members to communicate together through shared conversations.",
+      "Voice and Video Calling: Integrate calling functionality to support live communication where required.",
+      "Push Notifications: Set up alerts for new messages, friend requests, comments, mentions, and other important activities.",
+    ],
+  },
+  {
+    title: "Community Building and User Engagement",
+    description:
+      "Help users discover people with similar interests and become part of active communities. Our developers build community-focused features that make it easier to create groups, find relevant members, organize discussions, and manage interactions across the platform.",
+    points: [
+      "Groups and Communities: Develop public or private groups where members can join, share content, and participate in discussions.",
+      "People and Content Discovery: Add search and filtering options to help users find profiles, communities, and topics of interest.",
+      "Events and Activity Management: Include features for creating events, sharing details, and allowing users to participate.",
+      "Admin and Moderation Tools: Build reporting, content review, user management, and moderation controls to help administrators maintain the community.",
+    ],
+  },
+].map((item, i) => ({ ...item, id: i + 1, image: imageAt(slides, i) }));
+
+const whyCards = [
+  {
+    title: "Product Planning",
+    description:
+      "We begin by understanding your business objectives, target audience, and proposed app functionality. This helps us define a practical development scope and prioritize the features that matter most to your product.",
+  },
+  {
+    title: "The Right Technology",
+    description:
+      "Different social platforms require different technical approaches. We consider your required features, device compatibility, integrations, and development goals before selecting suitable technologies.",
+  },
+  {
+    title: "User-Friendly Interface Design",
+    description:
+      "A complicated interface can make it difficult for users to participate in a social platform. We focus on clear navigation, consistent layouts, and accessible interactions to make important features easier to use.",
+  },
+  {
+    title: "Development Support",
+    description:
+      "Your application may need additional features as your business develops. We consider maintainability and future requirements when planning the application structure and development approach.",
+  },
+  {
+    title: "Application Performance",
+    description:
+      "People want social applications that work well and do not hang when browsing content or opening other users’ profiles. We pay attention to application performance throughout development.",
+  },
+  {
+    title: "Real User Needs",
+    description:
+      "We do not add features for the sake of it. We analyze what your audience actually needs, such as messaging, content feeds, communities, notifications, and account settings.",
+  },
+  {
+    title: "Flexible Engagement",
+    description:
+      "You can choose how involved our developers are. Whether you want a whole team or only part of one, we can arrange this based on your project scope.",
+  },
+  {
+    title: "Post-Launch Assistance",
+    description:
+      "Releasing your application is just one step in its life cycle. You will face new requirements and may need technical changes, new features, integrations, and performance improvements. Let’s discuss what comes next.",
+  },
+].map((item, i) => ({ ...item, image: imageAt(services, i) }));
 
 // Phone: sirf digits, +, space, -, ( ) — "+" sirf shuru mein
 const sanitizePhone = (value) =>
@@ -241,33 +362,24 @@ export default function SocialMedia() {
             {/* Left Content */}
             <div className="lg:col-span-7 space-y-6">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-snug bg-linear-to-r from-red-500 via-red-800 to-red-900 bg-clip-text text-transparent">
-                Build a Social Networking App
+                Social Media App Development Firm
                 <br className="hidden sm:block" />
-                That Keeps Users Coming Back
+                for Bespoke Networking Apps
               </h1>
               <p className="text-base md:text-lg leading-relaxed text-black">
-                At DevApp Grid, we design and build enterprise-grade social
-                networking applications for ambitious brands that want to create
-                meaningful digital communities. Our USA-based development team
-                creates scalable solutions tailored to your business
-                requirements, with support for both Android and iOS platforms.
+                You already know who you want to bring together. We design the app that does
+                it. DevApp Grid is a social media app development firm, and our team takes
+                care of your feed, profiles, chat, notifications, and admin panel for iOS and
+                Android so that you can concentrate on your user base.
               </p>
+
               <p className="text-base md:text-lg leading-relaxed text-black">
-                Our social media applications are built around real user
-                engagement, making it easy for people to connect, share content,
-                discover relevant information, interact with communities, and
-                stay active on your platform. We can also integrate targeted
-                advertising, personalized discovery, real-time interactions,
-                notifications, and data-driven features to support long-term
-                growth.
-              </p>
-              <p className="text-base md:text-lg leading-relaxed text-black">
-                Beyond consumer-focused platforms, we develop corporate social
-                applications that help businesses strengthen communication
-                between customers, employees, partners, and internal teams. From
-                secure information sharing to real-time collaboration and
-                community engagement, we build connected digital experiences
-                around the way your organization operates.
+                Now, imagine the first member of your community. They download the app, open
+                it, and look around. Is there anyone to follow? Is there anything interesting
+                to read? Is it easy to say hello? If the answer is no, they might not return.
+                We take this moment seriously. That is why we build in follow suggestions from
+                day one, a convenient post button, and notifications whenever a user receives
+                a reply.
               </p>
               <div className="flex flex-wrap items-center gap-4 pt-6">
                 <Link
@@ -490,7 +602,7 @@ export default function SocialMedia() {
           </div>
 
           <div className="flex flex-col gap-y-6 px-5">
-            {bottomFeatures.map((item, index) => (
+            {platformFeatures.map((item, index) => (
               <div key={index} className="flex items-start gap-3">
                 <ChevronRight className="w-4 h-4 text-black shrink-0 mt-1" />
                 <p className="text-sm md:text-base text-black leading-relaxed">
@@ -516,12 +628,12 @@ export default function SocialMedia() {
         <section className="w-full max-w-6xl mx-auto md:py-16 px-5">
           <div className="text-center space-y-3">
             <h2 className="text-2xl md:text-3xl font-bold text-black">
-              Features of Social Networking App Development
+              Social Networking App Features
             </h2>
             <p className="text-black text-sm md:text-base max-w-6xl mx-auto">
-              Our social networking apps come with the features people expect
-              from a modern community platform, from rich profiles and feeds to
-              real-time chat and smart notifications.
+              The social networking applications we develop offer the features people expect
+              from the latest community apps, such as full profiles, feeds, chat, and
+              intelligent notifications.
             </p>
           </div>
         </section>
@@ -623,34 +735,32 @@ export default function SocialMedia() {
         <section className="py-12 px-4 max-w-5xl mx-auto font-sans text-center text-black">
           <div className="mb-12">
             <h2 className="text-2xl md:text-3xl font-extrabold text-black mb-6">
-              Custom Social Networking App Development
+              Various Types of Social Networking Applications
             </h2>
 
             <div className="space-y-6 text-sm md:text-base leading-relaxed text-black max-w-7xl mx-auto">
               <p>
-                Your social app should reflect the community you want to build,
-                not force it into a generic template. Our{" "}
-                <span className="font-semibold text-black">
-                  custom social networking app development services
-                </span>{" "}
-                transform your concept into a digital product designed around
-                your audience, goals, and revenue model.
+                There are various types of social networking applications, based on how they
+                are used and who uses them. Some of the applications we develop bring together
+                people who share common interests to discuss and exchange information with one
+                another.
               </p>
 
               <p>
-                Whether you're launching a new community platform, building a
-                niche network for a specific audience, or creating an internal
-                social app for your company, we build experiences that bring
-                profiles, feeds, messaging, groups, and engagement together in
-                one place.
+                We also develop networking applications for the corporate sector that help
+                people make useful contacts and communicate with the right people. These can
+                include professional profiles, business networking, direct messaging,
+                connection requests, industry groups, and content sharing. We also build
+                corporate social networks that help employees exchange updates, collaborate
+                with colleagues, and stay connected within their organizations.
               </p>
 
               <p>
-                From the first user journey to the technology powering the
-                platform, every part of your application is planned to keep
-                people connected and your business easy to scale. We combine
-                intuitive UI/UX, powerful functionality, and modern mobile
-                technology to create social products built for real-world use.
+                Our development services also include media-sharing and interest-based social
+                networks created with the intended audience in mind. From apps for sharing
+                photos and videos to those that connect fans and creators, or communities
+                based on hobbies, education, travel, or local networks, we design applications
+                that bring people together.
               </p>
             </div>
           </div>
@@ -684,7 +794,7 @@ export default function SocialMedia() {
                 clickable: true,
               }}
             >
-              {slides.map((slide) => (
+              {featureSlides.map((slide) => (
                 <SwiperSlide key={slide.id}>
                   <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 mb-10 px-5">
                     <div className="w-full lg:w-1/2">
@@ -713,7 +823,7 @@ export default function SocialMedia() {
                             key={index}
                             className="flex gap-3 items-baseline"
                           >
-                            <ChevronRight size={18} />
+                            <ChevronRight size={18} className="shrink-0" />
                             <span>{point}</span>
                           </div>
                         ))}
@@ -742,11 +852,12 @@ export default function SocialMedia() {
           <div className="bg-red-50 p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="max-w-2xl space-y-3">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-black leading-tight">
-                See How We Turn Your Idea Into an Innovative Product
+                More Than Posts and Scrolling. See Our Social Media App Development Projects.
               </h2>
               <p className="text-black text-sm md:text-base leading-relaxed">
-                Our portfolio shows why businesses across the USA trust us as
-                one of the best social networking app development companies.
+                Every social media platform has its own way of helping people meet. Get a
+                closer look at our portfolio to see the different navigation, discovery, and
+                communication features we’ve developed.
               </p>
             </div>
 
@@ -762,11 +873,12 @@ export default function SocialMedia() {
 
         <div className="text-center max-w-6xl mx-auto space-y-4 mt-15 px-5">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-black">
-            Technologies We Use
+            The Tech Stack Behind Modern Social Media Platforms
           </h2>
           <p className="text-black text-sm md:text-base leading-relaxed">
-            We use modern, proven technologies to build social networking apps
-            that are fast, secure, and ready to grow with your community.
+            You don’t have to worry about the technology. We choose the development
+            frameworks, APIs, cloud-based services, and modern databases that keep your
+            social media platform running smoothly.
           </p>
         </div>
         <section>
@@ -905,13 +1017,11 @@ export default function SocialMedia() {
         <section>
           <div className="text-center max-w-1xl mx-auto space-y-5 mt-15 mb-10 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-2xl font-extrabold text-black">
-              Offshore Web, Mobile & Software Development Company
+              A Los Angeles Software Company With an Offshore Team
             </h2>
             <p>
-              DevApp Grid is a leading software development company with over 7
-              years of experience. Over the years, our team has completed more
-              than 1,500 projects for companies of every size, offering flexible
-              solutions and real business value.
+              DevApp Grid is based in Los Angeles, USA, with an offshore development team.
+              We build mobile apps, websites, and custom software.
             </p>
           </div>
         </section>
@@ -950,18 +1060,20 @@ export default function SocialMedia() {
         <section>
           <div className="text-center max-w-6xl mx-auto space-y-4 mt-4 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-black">
-              Why Choose Us for Social Networking App Development?
+              Why Choose DevApp Grid for Social Networking App Development?
             </h2>
             <p className="text-black text-sm md:text-base leading-relaxed">
-              From design to development, testing to deployment, and everything
-              in between, we offer a wide range of scalable social networking
-              app solutions.
+              Choosing an app development partner involves more than comparing technologies
+              or development costs. You need a team that understands your product
+              requirements, communicates clearly, and can turn your plans into a working
+              application. At DevApp Grid, we focus on the development decisions that affect
+              your app’s usability, functionality, and future maintenance.
             </p>
           </div>
         </section>
         <section className="max-w-7xl mx-auto px-3 sm:px-5 py-10 sm:py-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 sm:gap-6">
-            {services.map((service, index) => (
+            {whyCards.map((service, index) => (
               <div
                 key={index}
                 className="border border-gray-200 p-6 sm:p-8 transition-all duration-300 hover:border-red-600  hover:shadow-lg"

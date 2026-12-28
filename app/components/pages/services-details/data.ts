@@ -355,6 +355,33 @@ const androidappdevelopment: ServicePage = {
     ],
   },
 
+  whyUs: {
+    title: "Why Hire Android Developers From DevApp Grid?",
+    text: "Getting an Android app built is just the starting point. Keeping it running smoothly in the background takes the right team. When you hire Android app developers in the USA through us, this is what you get:",
+    cards: [
+      {
+        title: "Flexible Engagement Models",
+        icon: "/images/cost-effective-icn.png",
+        text: "We want you to feel comfortable with the quotation. That's why we offer full-time, part-time, and daily or hourly hiring, depending on what the project calls for. We adjust the setup to fit you instead of squeezing you into it.",
+      },
+      {
+        title: "Transparency",
+        icon: "/images/transparency-Integrity-icn.png",
+        text: "Transparency in communication and in work is our core priority. You always get a clear, easy-to-understand quote, scope, and plan up front. When anything changes, we explain why.",
+      },
+      {
+        title: "Regular Updates",
+        icon: "/images/dedicated-teams.png",
+        text: "A dedicated, professional project manager keeps you updated 24/7, whenever you want. You get daily or weekly status reports through your preferred channel, whether that's phone, email, or Zoom.",
+      },
+      {
+        title: "NDA on Request",
+        icon: "/images/him-icn.png.webp",
+        text: "Worried about sharing an idea early? Tick the NDA box on the quote form, and we will sort that out before we talk details.",
+      },
+    ],
+  },
+
   benefits: {
     title: "What You Get When You Work With Us",
     points: [
@@ -554,13 +581,13 @@ stats: [
 const kotlinappdevelopment: ServicePage = {
   hero: {
     h1: "Kotlin App Development",
-    h2: "Build Modern Android Apps With Kotlin Expertise",
-    text: "Looking for a Kotlin app development company that can turn your product idea into a reliable Android application? DevApp Grid provides custom Kotlin app development services for startups, growing businesses, and established companies across the US. Our Kotlin developers build Android applications from the ground up, combining clean architecture, intuitive interfaces, secure functionality, and scalable technology. From a new product launch to improving an existing Android application, we focus on creating software that is built for real users and long-term growth. Kotlin is officially supported by Google for Android development and is designed to work seamlessly with the Android ecosystem, making it a strong choice for modern native applications.",
+    h2: "Turn Your Android App Idea Into a Powerful Digital Product",
+    text: "Are you looking for a Kotlin app development company in Los Angeles that offers advanced functionality? DevApp Grid provides custom development services for Kotlin-based Android apps, supporting startups and enterprises in creating secure and optimized Android apps. Our Kotlin developers cater to all kinds of app development, from understanding your product requirements to designing a consistent interface.",
     points: [
-      "Dedicated Kotlin Development Experts",
-      "Custom Android Apps at Competitive Rates",
-      "Provide Risk-Free 1-Week Trial",
-      "Flexible Engagement Models",
+      "High-Performance Android Applications",
+      "Clean & Maintainable Code Structure",
+      "Secure Data Storage & Management",
+      "Quick App Launch and Seamless Navigation",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -597,97 +624,97 @@ stats: [
 ],
 
   about: {
-    title: "DevApp Grid Kotlin App Development Services",
+    title: "DevApp Grid Makes Kotlin Work for Your Android Product",
     paragraphs: [
-      "At DevApp Grid, we help US businesses turn Android app ideas into reliable, scalable products with custom Kotlin app development. Our experienced Kotlin developers build applications from the ground up with a focus on clean functionality, intuitive user experiences, strong performance, and future-ready architecture. Whether you are launching a new application or upgrading an existing one, we tailor the development process around your product goals, users, and market requirements.",
-      "We go beyond delivering development services by working as a long-term technology partner for businesses looking to strengthen their digital presence. From initial planning and feature development to optimization and ongoing improvements, our team focuses on creating Kotlin applications that are practical, engaging, and built to support business growth. Ready to turn your Android app idea into reality?",
+      "An Android app requires more than just an attractive interface. It should react to users' activities properly, process information within a reasonable time, and make its features work together. Our team at DevApp Grid focuses on the technical details of your application, including codebase organization, background process management, API integration, and data exchange between app screens.",
+      "As a Kotlin app development company, we pay attention to the practical side of your application: account registration, in-app search, push notifications, payment processing, geolocation, and integration with your current enterprise systems. We make sure that features function properly not only in the development environment but also on various Android devices and screens.",
     ],
     image: "/images/kotin-right.jpg",
     imageAlt: "DevApp Grid offering exceptional Kotlin app development services",
   },
 
   process: {
-    title: "Our Kotlin App Design and Development Approach",
-    text: "A successful Android app starts with a well-defined development strategy. At DevApp Grid, we follow a structured Kotlin app development process that moves your idea from initial requirements to a thoughtfully designed product. Each stage helps us align the application with your business goals, technical needs, and user expectations.",
+    title: "From First Sketch to Google Play: How We Build Your Kotlin App",
+    text: "Creating a good Android app involves lots of decisions. DevApp Grid brings them all together in a six-stage development process. Each stage is shaped around a different part of your product, starting from its purpose and ending with the details of its practical usability.",
     steps: [
       {
-        title: "Requirement Discovery",
+        title: "Defining the Product",
         icon: '/svg/proces-icon-1.svg',
-        text: "Every app has its own purpose, audience, and functionality. We begin by understanding your business model, target users, core features, and project objectives. These insights give our Kotlin developers a clear foundation for planning the right application.",
+        text: "What will your application allow users to do? This is the main question behind your idea. Our team structures your idea, target audience, user roles, and business model, then creates a plan for design and development.",
       },
       {
-        title: "Technical Analysis",
+        title: "Choosing Technologies",
         icon: '/svg/proces-icon-2.svg',
-        text: "Before development begins, our team evaluates the requirements, technical considerations, integrations, and overall project feasibility. We then define an appropriate development strategy and architecture to create a stable and maintainable Android application.",
+        text: "Each capability of your app needs a technology choice. We determine how information must be stored, which APIs should interact with the application, and what is expected from the backend. After that, we evaluate Kotlin libraries, Android frameworks, and architectures to define the right technological base.",
       },
       {
-        title: "UI/UX Design",
+        title: "Making Sure Each Screen Is in Its Place",
         icon: '/svg/proces-icon-3.svg',
-        text: "An effective app should feel as intuitive as it looks. Our UI/UX designers create user flows, interfaces, and interactive experiences tailored to your audience. The designs are developed with Android usability and responsive experiences in mind, providing a clear foundation for Kotlin-based implementation.",
+        text: "From the login screen to the dashboard, each screen needs attention. Our design team professionally plans the navigation flow, design, buttons, forms, and interactions.",
       },
       {
-        title: "Development & Coding",
+        title: "Turning Functionality Into Reality",
         icon: '/svg/proces-icon-4.svg',
-        text: "This is where the approved designs and technical plan become a working Android application. Our Kotlin developers write structured, maintainable code and integrate the required features, APIs, databases, and third-party services to create an application that performs reliably as it grows.",
+        text: "This is where the actual development in Kotlin starts. Our developers write the code for all the agreed functionality and connect it to the back-end services. We check that your application includes all the needed database queries, related functionality, and interactions.",
       },
       {
-        title: "Testing & Quality Assurance",
+        title: "Pushing the Limits of the Application",
         icon: '/svg/proces-icon-5.svg',
-        text: "Before your app reaches users, it goes through thorough quality checks. Our QA team evaluates functionality, usability, performance, compatibility, and potential issues across relevant devices and environments. Testing throughout development helps identify problems early and ensures the application is ready for release.",
+        text: "Even when an application seems perfect, there is no guarantee that it is ready to be used. We test all of its features in various environments, including API communication, navigation, crashes, layouts, and behavior. We also run compatibility tests on relevant Android versions and devices.",
       },
       {
-        title: "Deployment & Handover",
+        title: "Preparing the Project for the Google Play Store",
         icon: '/svg/proces-icon-6.svg',
-        text: "Once the application has passed the required quality checks, we prepare it for release and deployment. We support the final launch process and provide the agreed project deliverables, including the source code and applicable ownership rights, so you retain control of your product after completion. Android applications can be prepared for distribution through the Google Play ecosystem using Android App Bundles and the appropriate release process.",
+        text: "Before release, the right configuration needs to be built. We prepare the Android App Bundle, configure the release assets, and help get your app ready for submission to Google Play. Once everything is complete, you get your project deliverables along with access to the source code.",
       },
     ],
   },
 
   services: {
-    title: "Kotlin App Development Services",
-    text: "Your Android product may need to be built from scratch, modernized, connected to an existing ecosystem, or supported long after launch. Our Kotlin app development services cover the full product journey, giving US businesses access to focused development expertise without forcing every project into the same technical model.",
+    title: "Kotlin App Development Services for Various Business Needs",
+    text: "A hotel booking application has entirely different needs from an application for stocks, photo editing, or playing music. That is why DevApp Grid's Kotlin app development services adapt the development process to the needs of each particular application.",
     appTypes: [
-      "Music Application Development",
-      "Hotel Application Development",
-      "Picture editing Application Development",
-      "Automotive App Development",
-      "Travel & Hospitality Application Development",
-      "Media Application Development",
-      "Stock market Application Development",
-      "Ebook Application Development",
-      "Ecommerce Application Development",
-      "On-demand Application Development",
+      "Music Streaming Application Development",
+      "Hotel Booking Application Development",
+      "Photo Editing Application Development",
+      "Automotive Application Development",
+      "Travel Booking Application Development",
+      "Media & Entertainment Application Development",
+      "Stock Trading Application Development",
+      "eBook Reader Application Development",
+      "eCommerce Application Development",
+      "On-demand Service Application Development",
     ],
     cards: [
       {
         title: "Custom Kotlin App Development",
         icon: '/images/cs-iphone-dev-icn.png',
-        text: "We develop custom Android applications in Kotlin around your workflows, users, features, and growth plans. From MVPs to full-scale products, we turn defined requirements into purpose-built mobile experiences.",
+        text: "Do you have an innovative idea that no available app can handle? Our Kotlin developers will help you develop an Android app based on your business model. This involves developing different modules, customizing workflows, handling user permissions, and creating features.",
       },
       {
         title: "Kotlin App Migration",
         icon: '/images/android-app-porting-icn.png',
-        text: "Have an existing Android application built with Java or another technology? We can assess the current codebase and plan a structured migration to Kotlin, helping modernize the application while protecting its existing functionality and reducing unnecessary disruption.",
+        text: "When you work on an older version of an Android app, developing new features becomes increasingly difficult. The DevApp Grid team helps companies migrate their Java Android apps to Kotlin by reviewing existing classes, dependencies, and functionality, along with Java and Kotlin interoperability issues.",
       },
       {
-        title: "Kotlin Integration Services",
+        title: "Kotlin Integrations",
         icon: '/images/app-iIntegration-icn.png',
-        text: "Modern applications rarely operate alone. We connect Kotlin applications with APIs, cloud platforms, databases, backend systems, payment services, authentication tools, and other third-party technologies to create a more connected product ecosystem.",
+        text: "Your Android app may need to connect with several external services to complete a single user action. We handle integrations with REST APIs, payment gateways, Firebase, cloud platforms, authentication services, and business databases. These connections allow your app to exchange information with the services it relies on.",
       },
       {
         title: "Kotlin App Maintenance & Support",
         icon: '/images/letdiscuss-icon.png.webp',
-        text: "An app needs attention after launch, too. Our Kotlin maintenance services cover bug resolution, performance improvements, feature enhancements, updates, and ongoing technical support to help keep your Android application stable as requirements and user expectations evolve.",
+        text: "Technical problems may arise from regular Android platform updates, changes in SDK requirements, or third-party dependencies. Our monthly maintenance and support covers compatibility issues, dependency updates, crashes, and code fixes.",
       },
       {
         title: "Kotlin App Strategy & Consulting",
         icon: '/images/android-app-consulting.png',
-        text: "Not sure which architecture, features, or development approach fits your product? Our Kotlin consultants evaluate your idea, technical requirements, and business objectives to help shape a practical development roadmap so you can invest in the right functionality from the start.",
+        text: "Our Kotlin consultation helps determine whether your application requires a native Android approach, a certain design pattern, particular Kotlin libraries, or another development strategy altogether. We can also analyze your codebase and technical issues.",
       },
       {
         title: "Kotlin Multiplatform Development",
         icon: '/images/android-app-consulting.png',
-        text: "When your product needs both Android and iOS, Kotlin Multiplatform can allow teams to share selected business logic or other common code while retaining platform-specific capabilities where they matter. We help determine what should be shared and what should remain native based on your product requirements.",
+        text: "With Kotlin Multiplatform, Android and iOS apps don't always need completely separate codebases. Developers can share selected parts of the code, including business logic, data processing, and network connections, across both platforms.",
       },
     ],
   },
@@ -711,12 +738,12 @@ const ipadappdevelopment: ServicePage = {
   hero: {
     h1: "iPad App Development",
     h2: "Custom iPad Application Development Service",
-    text: "DevApp Grid offers custom iPad application development services in Los Angeles for US businesses whose customers demand an app that doesn’t just look aesthetically pleasing but operates smoothly. As a trusted custom iPad app development company, we offer back-end, admin panel, and proper App Store support, with a fixed project quote after a free mapping-out call. The iPad app development service at DevApp Grid has been delivering native iPad applications with responsive layouts, platform-specific functionality, and intuitive interfaces at a friendly budget. Since 2016, the company has been supporting businesses, startups, and worldwide brands to scale up their revenue and achieve the highest standard in the market.",
+    text: "DevApp Grid offers custom iPad application development services in Los Angeles for USA businesses whose customers demand an app that doesn’t just look aesthetically pleasing but operates smoothly. As a trusted custom iPad app development company, we offer back-end, admin panel, and proper App Store support, with a fixed project quote after a free mapping-out call. iPad app development service at DevApp Grid digital agency has been offering native iPad applications that develop responsive layouts, platform-specific functionality, and intuitive interfaces at a friendly budget. Since 2016, the company has been supporting businesses, startups, and worldwide brands to scale up their revenue and achieve the highest standard in the market.",
     points: [
-      "Professional Custom iPad App Developers",
-      "Flexible Engagement Models",
-      "Expert Project Testing and Delivery",
-      "Sharpen iOS Solutions",
+      "Professional custom iPad App developers",
+      "Flexible engagement models",
+      "Expert project testing and delivery",
+      "Sharpen iOS solutions",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -753,7 +780,7 @@ stats: [
 ],
 
   about: {
-    title: "Get iPad App Design and Development Services",
+    title: "Get an iPad app design and development services",
     paragraphs: [
       "Build apps designed for the unique iPad experience. Gain the benefits of modern design enhancements that improve how users interact with the content they care about. At DevApp Grid, get custom iPad app development services rather than simply replicating phone screens. Our dedicated custom iPad developers create high-quality iPad displays, touch controls, multitasking capabilities, and Apple Pencil integration.",
       "We offer our services to a wide range of industries, such as education, healthcare, eCommerce, and many more. Just contact us to create a customized app that integrates with system-wide features, including controls, Live Activities, and widgets. Every project we undertake is tailored to your business requirements, bringing your concept to the digital market and targeting your intended audience with the right functional specifications.",
@@ -763,52 +790,52 @@ stats: [
   },
 
   whyChoose: {
-    title: "Why Choose DevApp Grid as Your iPad App Development Partner",
+    title: "Why Choose DevApp Grid as your iPad App Development Partner",
     text: "Step into promising business models of the future. Turn your concepts into iPad apps with DevApp Grid’s iPad development services. Whether your app is used to oversee classroom activities, showcase your products to customers during a sale, or help a business owner monitor daily operations, we build applications to suit your needs. Our aim is to build iPad applications with practical features such as Apple Pencil input, landscape layouts for different screen configurations, split-screen multitasking, and easy drag-and-drop functionality. Our apps are developed with these practical situations in mind. This means your app is designed and planned around the way people will actually use an iPad.",
     image: "/images/why-choose-us-cl.jpg",
     imageAlt: "Why choose DevApp Grid for iPad app development",
   },
 
   process: {
-    title: "iPad App Development Process From Idea to App Store",
-    text: "Every reliable application starts with a strategic process, and our iPad application developers follow a systematic life cycle to ensure that nothing is left to chance. We start by asking the right questions before any design and development.",
+    title: "iPad App Development Process from idea to App Store",
+    text: "Every reliable application starts with a strategic process, and our iPad application developers follow a systematic Life Cycle to ensure that nothing is left to chance. Start by asking the right questions before any design and development.",
     steps: [
       {
         title: "Requirements",
         icon: '/svg/proces-icon-1.svg',
-        text: "Every successful iPad application starts with a clear understanding of its requirements and purpose. We begin by learning how your app will operate, how it will be different from just having a website, what features it will offer to customers, and who it will serve.",
+        text: "Every successful iPad application starts with a clear understanding of its requirements and purpose. We’ll begin after knowing how your app will operate, how it can be different from just having a website, what features it’ll offer to customers, and who it will serve.",
       },
       {
         title: "Project Plan",
         icon: '/svg/proces-icon-2.svg',
-        text: "Once the requirements are clear, your idea goes into a structured development plan. We sketch a robust and strategic approach, research your app’s competitors, compile the documentation, and evaluate how the application will handle multiple iPad screen resolutions, sizes, and usage scenarios.",
+        text: "Once the requirements are done, it’s the point where your idea goes into a structured development plan. Sketch a robust and strategic approach, conduct your app’s competitors research, compile the documentation data, and also evaluate how the application will handle multiple iPad screen resolutions/sizes and usage scenarios.",
       },
       {
         title: "UI/UX Design",
         icon: '/svg/proces-icon-3.svg',
-        text: "Next, our creative UI/UX designers start their work, creating layouts for the iPad’s larger display and the interaction between design elements. Once the navigation, screen arrangements, and blueprint are done, we evaluate the app’s actions, environment, and flow. Depending on your requirements, the design may also account for Apple Pencil input, landscape layouts, split-screen multitasking, and drag-and-drop functionality.",
+        text: "Then, our creative UI/UX designer starts their work. Create the layouts of iPads' larger display and interaction between design elements. Once the navigation, screen arrangements, and blueprint are done, evaluate the app’s actions, environment, and flow. Depending on your requirements, the design may also account for Apple Pencil input, landscape layouts, split-screen multitasking, and drag-and-drop functionality.",
       },
       {
         title: "Development",
         icon: '/svg/proces-icon-4.svg',
-        text: "Then we move forward to the development stage, where most of the coding and refinement takes place. APIs, the app’s front end and back end, and server technology are all managed efficiently. That is why it pays to hire experienced iPad app developers.",
+        text: "Then we move forward to the development stage. A lot of coding and rewriting is finished through the iPad app development stage. API, mobile app front and backend, and backend/server technology are all managed efficiently. So always hire the best iPad app developers.",
       },
       {
         title: "QA & Testing",
         icon: '/svg/proces-icon-5.svg',
-        text: "Before launch, our QA and testing specialists test your app on different iPadOS versions and check for any unexpected bugs. Further testing covers performance, functionality, security, compatibility, and automated testing.",
+        text: "Before launch, our QA/testing specialists test your app on different iOS versions. Check the odd bugs. Further testing, such as performance, functionality, security, compatibility, and automated testing.",
       },
       {
         title: "Support & Maintenance",
         icon: '/svg/proces-icon-6.svg',
-        text: "Once the testing stage is done, we prepare the final build and handle the App Store submission, then address any issues identified during the release process, since that is when real users find things nobody expected.",
+        text: "Once the testing stage is done, we prepare the final build and handle the app store submission, then address any issues identified during the release process, since that is when real users find things nobody expected.",
       },
     ],
   },
 
   services: {
     title: "iPad App Development Built Around Your Business Needs",
-    text: "As a leading custom iPad application development company in Los Angeles, we work with startups and large businesses, offering apps for different purposes and operational requirements, including:",
+    text: "As the best custom iPad application development company in the Los Angeles work with startups and large businesses, offering multiple apps for different purposes and operational requirements following are:",
     cards: [
       {
         title: "Customer-Facing iPad Applications",
@@ -833,12 +860,12 @@ stats: [
       {
         title: "Healthcare Applications",
         icon: '/images/android-app-consulting.png',
-        text: "Develop applications for team operations, information access, and appointment scheduling. Architecture and security planning take into consideration the requirements for regulated data and sensitive information.",
+        text: "Develop applications for team operations, information access, and appointment scheduling. Architecture and security planning took into consideration requirements concerning regulated data and sensitive information.",
       },
       {
         title: "Extension of Current iOS Apps",
-        icon: '/images/android-app-consulting.png',
-        text: "Before making any changes to your existing application, we assess its current architecture and functionality. This makes it possible for your product to reach a greater number of people without treating the larger screen as an afterthought.",
+        icon: '/images/app-testing-icn.png',
+        text: "Before any changes in your existing application. We may assess its current architecture and functionality. Make it possible for your product to cater to a greater number of people without considering the larger screen as an afterthought.",
       },
     ],
   },
@@ -860,13 +887,14 @@ stats: [
 };
 const pwadevelopment: ServicePage = {
   hero: {
-    h1: "Progressive Web App Development Company in the USA",
-    h2: "Turn Your Website Into an Experience That Feels Closer to an App",
-    text: "DevApp Grid builds Progressive Web Apps for US businesses that want fast, responsive, and installable digital products without relying entirely on traditional app-store distribution. Our PWA development services deliver app-like interfaces, offline capabilities, and reliable performance across modern devices.",
+    h1: "Progressive Web App Development Company in Los Angeles",
+    h2: "Your Next Application Does Not Have to Start From an App Store",
+    text: "DevApp Grid is a top progressive web app development company in Los Angeles. We build quality web apps where your customers can browse products and check their account details with ease. Our professional developers take care of the technical part of your app, such as app installation, data caching, and integrating the PWA with your business processes.",
     points: [
-      "Industry-Specific PWA Developers",
-      "Risk-Free 1-Week Trial",
-      "Flexible Engagement Models",
+      "Expert PWA Engineers",
+      "Secure HTTPS Implementation",
+      "Browser & Device Compatibility",
+      "24/7 Professional Support",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -890,8 +918,8 @@ const pwadevelopment: ServicePage = {
   },
 
   trusted: {
-    title: "Progressive Web App Development Company USA",
-    text: "Some digital products need to reach customers instantly. Others need to support teams, streamline operations, or serve thousands of users without becoming difficult to manage. Our PWA development company in the USA builds progressive web applications around those real-world requirements. From commerce and SaaS products to healthcare, finance, and logistics platforms, our developers create PWA solutions that fit the way your business operates, not a generic development template.",
+    title: "A Little About the People Behind DevApp Grid",
+    text: "Excellent software requires time, experience, and great attention to detail. Since 2016, DevApp Grid has worked on development projects for various companies in different industries, successfully delivering simple apps as well as complex software. Every project has its own difficulties and unique requirements, and our developers always aim to do their best. Let us introduce you to the experience and projects of DevApp Grid.",
   },
 
 stats: [
@@ -903,8 +931,8 @@ stats: [
 ],
 
   techStack: {
-    title: "Built on the Right Technology Stack for PWA",
-    text: "Technology should support the product, not dictate it. Our PWA developers select the right combination of frameworks, APIs, databases, caching strategies, and browser capabilities based on your application's purpose. Whether you're replacing an outdated web experience or creating a new digital platform, we build the technical foundation with today's requirements and tomorrow's expansion in mind.",
+    title: "The Technologies That Power Our PWA Development",
+    text: "No progressive web application relies on a single technology. DevApp Grid chooses the development stack depending on your application's requirements. Our expert developers may use JavaScript frameworks, HTML5, CSS3, web app manifests, caching mechanisms, and API technologies. Our purpose is to keep the technology stack simple without adding more than what the application requires.",
     items: [
       "Ionic",
       "Laravel",
@@ -919,117 +947,96 @@ stats: [
   },
 
   about: {
-    title: "A Development Team That Thinks Beyond the Build",
+    title: "What Makes DevApp Grid a Strong Choice for PWA Development?",
     paragraphs: [
-      "The right developers don’t just turn requirements into code; they question what can be improved. Our PWA developers look at your product from both technical and business perspectives, helping identify smarter ways to structure features, simplify user journeys, and make better use of web capabilities.",
-      "Whether you’re validating a new PWA idea, modernizing an existing platform, or adding specialized expertise to your in-house team, you can bring us in where we create the most value. You bring the challenge. We bring the people, technology, and experience to solve it.",
+      "A PWA needs more than a good-looking interface to work well. Things like service worker setup, browser permissions, caching, and secure data exchange all play a part in how the application behaves.",
+      "At DevApp Grid, we pay attention to these behind-the-scenes details because they can make a real difference to how smoothly people use your app.",
     ],
     image: "/images/app-idea-DevApp.jpg",
     imageAlt: "PWA development team at DevApp Grid",
   },
 
   services: {
-    title: "PWA Development Services We Offer",
-    text: "A great PWA should make the next action feel obvious. Whether you're launching a new digital product or rethinking an existing one, our PWA development services help turn business requirements into web experiences people can actually use, return to, and rely on.",
+    title: "High-Quality PWA Development Services",
+    text: "Do you need a web app that works like a mobile app without any app store downloads? It's high time for a PWA. At DevApp Grid, we provide everything from PWA development from scratch to PWA website redesign. Check out our PWA services below:",
     cards: [
       {
         title: "Custom PWA Development",
         icon: '/images/cs-iphone-dev-icn.png',
-        text: "From e-commerce and booking platforms to customer portals and SaaS products, our PWA developers create solutions around your workflows, features, and audience without forcing your product into a cookie-cutter structure.",
+        text: "Our custom PWA development service helps you with web shops, booking apps, client portals, and SaaS portals. You get a sophisticated design, smooth functionality, appropriate UI/UX, and other features depending on your needs. We also cover user accounts, payment features, product browsing, and more.",
       },
       {
         title: "Progressive Web Design",
         icon: '/images/android-app-consulting.png',
-        text: "Make the browser feel less like a browser. Our progressive web design services focus on creating interfaces that feel natural across phones, tablets, and desktops. We balance visual appeal with practical interaction, ensuring typography, motion, navigation, and layouts work together without adding unnecessary weight to the experience.",
+        text: "We develop your PWA not as a clone of your desktop website but to work well on phone screens. We take care of the design of all screens, menus, buttons, and other UI components, and everything is carefully designed from start to finish.",
       },
       {
         title: "PWA Consulting",
-        icon: '/images/android-app-consulting.png',
-        text: "Not every business needs a PWA, and that\u2019s exactly what we help you determine. Our PWA consultants assess your existing platform, technical setup, audience, and business objectives to identify whether a progressive web app makes sense for your product. You get a practical roadmap based on your situation, not a technology-first sales pitch.",
+        icon: '/images/letdiscuss-icon.png.webp',
+        text: "Considering turning your website into a PWA? DevApp Grid consultants will check your existing tech stack and discuss the needs of the application you want to create. Then we will suggest a tech stack that fits your requirements and the features you need.",
       },
       {
         title: "PWA Migration",
         icon: '/images/android-app-porting-icn.png',
-        text: "Turn an aging digital product into something built for today. We help businesses move from conventional websites or mobile applications to a PWA without throwing away valuable work. Our team reviews the existing code, features, integrations, and data, then creates a migration path that prioritizes what should stay, what needs reworking, and where the new experience can do more.",
+        text: "You don't need to go back and rebuild your application from scratch. We go through your existing application and identify the features, content, and integrations that can be transferred to a PWA, then make the required adjustments so it is installable and adaptive.",
       },
       {
-        title: "Progressive App Shell Architecture",
+        title: "App Shell Architecture",
         icon: '/images/app-iIntegration-icn.png',
-        text: "The app shell model is what makes PWAs feel instant. We design and implement a robust app shell architecture that loads your core UI immediately, even on slow or unreliable networks, and then fills in the dynamic content around it. This approach dramatically improves perceived performance and keeps users engaged instead of staring at a loading screen.",
+        text: "We set up the main elements of your progressive web app, such as navigation, header, and UI components, so they can load from the cache whenever needed. Service workers manage the cache and control how content is stored, updated, and retrieved.",
       },
       {
-        title: "PWA Testing & Quality Assurance",
-        icon: '/images/letdiscuss-icon.png.webp',
-        text: "We put your PWA through real-world checks across browsers and devices, examining everything from core functionality and navigation to offline behavior and performance. The goal is simple: catch the problems your users shouldn\u2019t have to find.",
-      },
-      {
-        title: "PWA Performance Optimization",
-        icon: '/images/letdiscuss-icon.png.webp',
-        text: "Every second matters when a customer is waiting. Our developers identify the technical bottlenecks slowing down your PWA and improve areas such as asset delivery, caching, rendering, and application loading. We use performance audits and Lighthouse insights to uncover opportunities for a faster, smoother experience across real-world devices and network conditions.",
-      },
-      {
-        title: "PWA Support & Maintenance",
-        icon: '/images/android-app-consulting.png',
-        text: "Launch day is where the next chapter begins. Our support team helps keep your PWA dependable as browsers, operating systems, integrations, and business requirements evolve. From troubleshooting and security updates to compatibility improvements and ongoing enhancements, we keep the application ready for what comes next.",
-      },
-      {
-        title: "AI Solutions for PWA",
-        icon: '/images/cs-iphone-dev-icn.png',
-        text: "Make your web application respond with more intelligence. Our developers bring AI into PWAs for use cases such as smarter search, personalized recommendations, automated content, virtual assistance, and predictive functionality. We select AI approaches according to the actual use case, keeping the experience useful without turning your application into an unnecessarily complex system.",
-      },
-      {
-        title: "PWA Integration Services",
-        icon: '/images/app-iIntegration-icn.png',
-        text: "A PWA does not exist in standalone mode; it needs to work with your CRM, ERP, payment gateway, analytics platform, and other business tools. Our PWA integration service connects your progressive web app to the systems and APIs that power your operations. We have integrated PWAs with Salesforce, HubSpot, Stripe, Shopify, SAP, and many other enterprise platforms.",
+        title: "Quality Assurance",
+        icon: '/images/quality-first-icn.png',
+        text: "A progressive web app may work perfectly in one browser and differently in another. That's why we go beyond checking that pages open. We also test installation, navigation, forms, loading, caching, and offline mode across compatible browsers and devices.",
       },
     ],
     appTypes: []
   },
 
   whyUs: {
-    title: "Why US Businesses Choose DevApp Grid for PWA Development",
-    text: "Choosing a PWA development partner is about more than finding people who can code. You need a team that can protect your idea, make sound technical decisions, work within your business environment, and deliver a product you can confidently put in front of customers. That’s where DevApp Grid brings value.",
+    title: "Why Companies Choose DevApp Grid for PWA Development",
+    text: "Handing your product idea over to a development team takes trust. You need people who listen to what you have in mind, understand why each feature matters, and take the time to get familiar with your business. That's important because every decision, from the way a feature works to how users move through the app, can affect the final product. You want a team that takes your ideas seriously and gives your project the attention it deserves.",
     cards: [
       {
-        title: "Your Idea Stays Yours",
-        icon: '/images/data-protection-icn.png',
-        text: "Your product concept, business information, and technical details deserve careful handling. We can work under non-disclosure agreements and follow appropriate practices for protecting confidential project information throughout the engagement.",
-      },
-      {
-        title: "No Black Box Development",
-        icon: '/images/custom-dp-icn.png',
-        text: "You shouldn't need a technical background to know what's happening with your project. Our communication structure keeps you informed about progress, upcoming work, decisions, and potential roadblocks through channels that fit your team.",
-      },
-      {
-        title: "Milestones You Can Measure",
+        title: "Business Operations",
         icon: '/images/easy-commution-icn.png',
-
-        text: "A realistic delivery plan gives everyone a common target. We break development into defined milestones and track progress against them, helping you see what's completed, what's next, and where priorities may need adjustment.",
+        text: "Your project is planned around your business needs and company functions from the start. Even the smallest change to the checkout procedure, customer account, or your internal processes is tested at every step.",
       },
       {
-        title: "Pricing Without Guesswork",
-        icon: '/images/dedicated-teams.png',
-        text: "Your technology investment should be understandable before development begins. We provide pricing based on your selected engagement model and project requirements, with changes to scope discussed before they become additional work.",
-      },
-      {
-        title: "Agile Development Methodology",
-        icon: '/images/on-time-icn.png',
-        text: "Your PWA shouldn't be locked into decisions made months ago. With an Agile development approach, work is delivered in manageable stages, giving you opportunities to review functionality, refine priorities, and make informed decisions as the product takes shape.",
-      },
-      {
-        title: "Expertise Where You Need It",
-        icon: '/images/quality-first-icn.png',
-        text: "Need a complete PWA development team or specialized developers to strengthen your existing resources? We can provide the right combination of frontend, backend, UI/UX, QA, and project expertise based on your project scope.",
-      },
-      {
-        title: "Quality Starts Before Launch",
-        icon: '/images/cost-effective-icn.png',
-        text: "We don't leave quality checks until the final week. Testing is incorporated throughout development, covering functionality, browser compatibility, responsive behavior, integrations, and other areas that can affect the experience once your PWA goes live.",
-      },
-      {
-        title: "Support After the Launch",
+        title: "Your Opinion Matters",
         icon: '/images/letdiscuss-icon.png.webp',
-        text: "A live PWA will encounter new requirements, browser changes, performance needs, and feature opportunities over time. Our PWA maintenance and support services help you address those changes and continue improving the product after its initial release.",
+        text: "Whether you have a complete, well-planned structure for your application or just some ideas, we handle the rest. We always leave room for discussion, and your suggestions are considered in decisions about features, design, and technology.",
+      },
+      {
+        title: "User Experience",
+        icon: '/images/custom-dp-icn.png',
+        text: "Our UI/UX designers create functional touch interactions, smooth animations, clear navigation, typography, and appropriate page layouts. Your PWA should feel like an app rather than a mobile browser, so you get smooth transitions, fast-loading pages, and installation prompts for an experience without complications.",
+      },
+      {
+        title: "Security and Privacy",
+        icon: '/images/data-protection-icn.png',
+        text: "Our expert developers set permissions for features such as camera access, notifications, cookies, geolocation, and gallery. We work to keep personal data confidential and apply security principles such as user authentication, session management, access control, and HTTPS connections.",
+      },
+      {
+        title: "Strategic Architecture",
+        icon: '/images/dedicated-teams.png',
+        text: "As your PWA gets more traffic, it should be able to handle more requests, user data, and background processes. We tailor the backend, APIs, database design, and cloud infrastructure to your application's expected load. We also factor in caching, service workers, and content delivery so the application stays responsive as usage increases.",
+      },
+      {
+        title: "Insightful Analytics",
+        icon: '/images/quality-first-icn.png',
+        text: "Understanding how visitors use your PWA helps you make informed decisions about your product. We can incorporate analytics software that tracks page visits, app installs, user paths, feature utilization, conversion events, and repeat visitors.",
+      },
+      {
+        title: "Always a Priority",
+        icon: '/images/on-time-icn.png',
+        text: "A feature that seemed essential at first may lose its importance once you have used the product or its other features. We take this into account and make sure the right changes are made within scope.",
+      },
+      {
+        title: "Trustworthiness",
+        icon: '/images/cost-effective-icn.png',
+        text: "Once your clients start using the PWA we developed, you will be able to see what should be improved or added. There may be problems to fix or additional features to build. Get in touch with us to continue working on your project.",
       },
     ],
   },
@@ -1230,14 +1237,14 @@ stats: [
 };
 const flutterappdevelopment: ServicePage = {
   hero: {
-    h1: "Flutter App Development Company USA",
-    h2: "Build a Cross-Platform Mobile App That Works Seamlessly on iOS and Android",
-    text: "From startups launching their first mobile product to established companies modernizing their digital operations, we create feature-rich, scalable Flutter applications tailored to specific business requirements. Our team combines strong technical expertise with product-focused thinking to deliver apps that are built for today's users and ready for tomorrow's growth.",
+    h1: "Flutter App Development Company in Los Angeles",
+    h2: "Choosing a Flutter development company shouldn't mean giving up control of your application.",
+    text: "Your organization owns the software and code we build, giving you control over how it is used, supported, and evolved. DevApp Grid builds fast, polished Flutter apps for iPhone and Android from one codebase. Build for iOS and Android using a shared Flutter codebase, reducing the need to maintain two separate applications.",
     points: [
-      "Hire Dedicated Flutter Developers",
-      "Custom Apps Without Unnecessary Overhead",
-      "Provide 1-Week Risk-Free Trial",
-      "Flexible engagement models",
+      "A one-week risk-free trial before you commit",
+      "A working build in your hands at the end of every sprint",
+      "Full ownership of your source code from day one",
+      "NDA-protected, secure development",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -1265,121 +1272,121 @@ const flutterappdevelopment: ServicePage = {
     text: "DevApp Grid is a leading Software, Web, & Mobile App Development Company with a vast area of experience in crafting stunning and end to end encrypted technology solutions. We offer excellent expertise of the industry followed by an exactly planned approach to elevate your growth.",
   },
 
-stats: [
-  { value: "10+", label: "Years of experience", image: "/svg/icon-5.svg" },
-  { value: "1500+", label: "Successful Projects", image: "/svg/icon-6.svg" },
-  { value: "200+", label: "Happy Clients World Wide", image: "/svg/icon-7.svg" },
-  { value: "800K+", label: "Hours Invested", image: "/svg/icon-8.svg" },
-  { value: "100%", label: "Best Quality Delivery", image: "/svg/icon-9.svg" },
-],
+  stats: [
+    { value: "10+", label: "Years of experience", image: "/svg/icon-5.svg" },
+    { value: "1500+", label: "Successful Projects", image: "/svg/icon-6.svg" },
+    { value: "200+", label: "Happy Clients World Wide", image: "/svg/icon-7.svg" },
+    { value: "800K+", label: "Hours Invested", image: "/svg/icon-8.svg" },
+    { value: "100%", label: "Best Quality Delivery", image: "/svg/icon-9.svg" },
+  ],
 
   about: {
-    title: "DevApp Grid for Flutter App Development",
+    title: "Flutter App Development Services. Reach Users on Every Screen.",
     paragraphs: [
-      "Whether you're launching a new mobile product or looking to modernize an existing application, DevApp Grid brings together strategy, UI/UX, engineering, and scalable Flutter development to help you move from concept to market with confidence.",
-      "Ready to turn your idea into a Flutter app?",
+      "DevApp Grid makes collaboration straightforward, with clear development milestones and regular project updates. We adapt our development approach to your existing workflows and technical requirements.",
+      "Take control of your codebase with tooling and automated testing. We also give you a user-friendly UI/UX, scalable Flutter development, and robust engineering that'll support your business application.",
     ],
     image: "/images/flutter-app-right.jpg",
-    imageAlt: "Flutter app development company USA",
+    imageAlt: "Flutter app development company in Los Angeles",
   },
 
   process: {
-    title: "Our Flutter Design & Development Approach",
-    text: "At DevApp Grid, we believe quality starts before development begins. We take time to understand your product, define the right direction, and build with a clear focus on usability, performance, and business value. Our approach is intentionally structured so your Flutter app moves forward without sacrificing quality for speed.",
+    title: "From the First Discussion to Your App's Release",
+    text: "Fewer copies, less manual work, and no more meetings about which number is right. We do not replace software for the sake of it. The assessment tells you, tool by tool, what is worth owning and what is not. Let's read more about what we offer:",
     steps: [
       {
-        title: "Discovery & Requirements",
+        title: "Discovery & Project Planning",
         icon: '/svg/proces-icon-1.svg',
-        text: "We begin by understanding your business model, target audience, app objectives, and functional requirements. Our team evaluates the project in detail and creates a practical Flutter development roadmap aligned with your priorities, timeline, and growth plans.",
+        text: "We start your project by discussing your application requirements and business objectives. We plan your goals and streamline your key features, user roles, and target audience. Our developers also assess technical requirements, backend needs, and third-party integrations.",
       },
       {
-        title: "UI/UX Design & Prototyping",
+        title: "UI/UX Design & Approval",
         icon: '/svg/proces-icon-2.svg',
-        text: "Your app's interface creates the first impression, so we make every screen count. Our designers develop wireframes, user flows, and interactive prototypes to visualize the product before development begins, refining the experience around usability and your brand identity.",
+        text: "Our creative designers outline the overall app UI/UX, build wireframes, appropriate screen layouts, and proper visual elements under the concept of a user-friendly interface. We can also create interactive prototypes to demonstrate navigation and user interactions before development begins.",
       },
       {
-        title: "Flutter App Development",
+        title: "App Building & Quality Checks",
         icon: '/svg/proces-icon-3.svg',
-        text: "Our Flutter developers bring the approved concept to life using modern development practices and a clean, maintainable codebase. We build core functionality, integrate required services, and follow established coding standards to create an application that's reliable today and ready to scale tomorrow.",
+        text: "Once app designs are approved, our Flutter developers start building the application. This includes developing the user interface, implementing app features, connecting APIs and backend services, and integrating required third-party tools. After that, our QA team checks functionality, navigation, and device compatibility to give you a better experience.",
       },
       {
-        title: "Testing & Quality Assurance",
-        icon: '/svg/proces-icon-4.svg',
-        text: "Quality checks are built into our Flutter development lifecycle, not added at the end. Our QA specialists evaluate functionality, usability, performance, compatibility, and integrations throughout development to identify issues early and deliver a dependable application.",
-      },
-      {
-        title: "Deployment",
+        title: "Release & Deployment",
         icon: '/svg/proces-icon-5.svg',
-        text: "Once your application passes the required quality checks, we prepare it for production and manage the publishing process on the Google Play Store, Apple App Store, or both. We handle the release requirements so your app is ready for its audience.",
-      },
-      {
-        title: "Post-Launch Support",
-        icon: '/svg/proces-icon-6.svg',
-        text: "Our work continues after your Flutter app goes live. Our support team helps address technical issues, resolve bugs, and maintain smooth performance during the agreed support period, giving you greater confidence after deployment.",
+        text: "In this stage, we generate production builds, configure app store requirements, and support submission to Google Play and Apple's App Store. Once the app is live, DevApp Grid can continue providing technical support through bug fixes, dependency updates, OS compatibility adjustments, and performance improvements.",
       },
     ],
   },
 
   services: {
-    title: "Flutter App Development Services",
-    text: "Bring your mobile product to market faster with a Flutter development team focused on performance, usability, and long-term growth. We engineer cross-platform applications that deliver a consistent experience across devices while giving businesses a practical foundation for future expansion. From early product concepts to polished applications, our team combines modern Flutter capabilities with thoughtful product strategy to turn ideas into market-ready digital experiences.",
+    title: "Our Flutter App Development Services Approach",
+    text: "DevApp Grid provides Flutter development services to address all the different needs of modern businesses, with each solution planned around its intended users and functionality.",
     cards: [
       {
         title: "Flutter UI/UX Design",
         icon: '/images/android-app-consulting.png',
-        text: "Create an interface that feels natural, looks distinctive, and keeps users moving effortlessly through your app. Our designers craft Flutter-ready experiences by combining user research, intuitive navigation, visual systems, interaction design, and information architecture. The result is a polished mobile experience that reflects your brand while making every interaction clear and purposeful.",
-      },
-      {
-        title: "Flutter iOS App Development",
-        icon: '/images/cs-iphone-dev-icn.png',
-        text: "Deliver a polished iOS experience without maintaining separate codebases for every platform. Our Flutter developers build responsive, intuitive applications that align with Apple\u2019s usability standards while supporting the performance, functionality, and scalability your product demands. From streamlined interfaces to complex app experiences, we create iOS solutions designed to attract users and support meaningful business outcomes.",
-      },
-      {
-        title: "Flutter App Migration",
-        icon: '/images/android-app-porting-icn.png',
-        text: "Move your existing mobile product to Flutter without putting your current users or business operations at risk. Our team evaluates your existing application, architecture, functionality, and dependencies before planning the migration. We then rebuild or transition the product into a modern Flutter codebase.",
+        text: "We design mobile interfaces through user flows, wireframes, interactive prototypes, navigation structures, and visual elements. Each screen is planned around how people will use the application, not simply how it looks.",
       },
       {
         title: "Flutter Android App Development",
         icon: '/images/app-iIntegration-icn.png',
-        text: "Launch a powerful Android application without compromising on speed, functionality, or user experience. Our Flutter developers build feature-rich Android solutions tailored to your product requirements, integrating the functionality your business needs while maintaining responsive performance across supported devices. From MVPs to complex applications, we create Android products designed for real-world use and future growth.",
+        text: "Our Flutter Android development includes custom screens, device functionality, API connections, notifications, authentication, and other features your application needs. We also consider different Android screen sizes, operating system versions, and device capabilities.",
+      },
+      {
+        title: "Flutter iOS App Development",
+        icon: '/images/cs-iphone-dev-icn.png',
+        text: "Bring your product to iPhone and iPad users with an interface designed for Apple's mobile ecosystem. We develop application screens, navigation, device integrations, and platform-specific functionality while using Flutter's shared codebase wherever practical.",
       },
       {
         title: "Custom Flutter App Development",
         icon: '/images/letdiscuss-icon.png.webp',
-        text: "No two businesses have the same product requirements, which is why we build Flutter applications around your specific goals rather than relying on one-size-fits-all solutions. We translate your workflows, audience needs, and technical requirements into purpose-built mobile products with the features and integrations your business actually needs. Whether you're launching a new digital product or modernizing an existing one, our custom Flutter solutions are structured to support your next stage of growth.",
+        text: "We develop custom mobile products around your operational workflows, user requirements, and business rules. Our custom Flutter app development also includes customer portals, booking platforms, marketplaces, and internal business tools with multiple user roles.",
+      },
+      {
+        title: "Flutter App Migration",
+        icon: '/images/android-app-porting-icn.png',
+        text: "Our Flutter app migration covers all aspects, whether you're replacing an older cross-platform framework or moving from iOS development to native Android. Our developers analyze your current database, API, and third-party integrations before planning.",
       },
       {
         title: "Flutter App Support & Maintenance",
         icon: '/images/android-app-consulting.png',
-        text: "Launching your Flutter app is only the beginning. We provide ongoing technical support to keep your application stable, secure, and ready for changing user expectations. From performance optimization and bug resolution to compatibility updates, feature enhancements, and routine monitoring, our maintenance services help protect your investment and keep your app performing reliably over time.",
+        text: "Our Flutter app support and maintenance covers fixing bugs, updating dependencies, staying compatible with operating systems, and improving system performance, while adding features and sorting out problems in a timely manner.",
       },
     ],
   },
 
   whyUs: {
-    title: "Why Businesses Choose Us for Flutter App Development?",
-    text: "Choosing the right Flutter development partner can directly influence your product\u2019s quality, launch timeline, and ability to scale. We combine technical expertise with a collaborative delivery approach to help businesses turn Flutter concepts into dependable mobile products. From the first planning session through post-launch improvements, our focus stays on delivering measurable value without compromising communication or quality.",
+    title: "Why Choose DevApp Grid",
+    text: "Flutter is an open-source framework for building beautiful, natively compiled, multi-platform applications from a single codebase. At DevApp Grid, our professionals have a strong command of it. The following are the reasons to choose DevApp Grid:",
     cards: [
       {
-        title: "Predictable Project Delivery",
-        icon:"/images/him-icn.png.webp",
-        text: "We understand that a delayed launch can affect marketing plans, revenue opportunities, and competitive positioning. Our team works with clearly defined milestones, realistic timelines, and structured development processes to keep your Flutter project moving forward and help you reach the market when planned.",
+        title: "Under Your Requirements",
+        icon: "/images/him-icn.png.webp",
+        text: "We don't offer any random coding or technology stack. First we go through your business structure, current operations, your budget, product objectives, and target market. Then we suggest an approach.",
       },
       {
-        title: "Client-Centered Collaboration",
-        icon:"/images/transparency-Integrity-icn.png",
-        text: "Your ideas remain an important part of the development process. We work collaboratively, welcome feedback, and keep product decisions aligned with your vision rather than treating development as a one-way handoff.",
+        title: "Know What You're Paying For",
+        icon: "/images/cost-effective-icn.png",
+        text: "Our Flutter development services are competitively priced, and our costs shouldn't leave you with any questions. Before any agreement, you'll have a complete payment plan, project scope, expected timelines, and engagement terms.",
       },
       {
-        title: "Clear, Open Communication",
-        icon:"/images/dedicated-teams.png",
-        text: "You should never have to wonder what is happening with your project. We maintain transparent communication throughout development, sharing progress, discussing technical decisions, and addressing challenges early so you always have a clear view of where your product stands.",
+        title: "Stay in the Loop",
+        icon: "/images/letdiscuss-icon.png.webp",
+        text: "You can contact us whenever you need or want to. You can bring us into an existing project or involve us in a new development initiative. You shouldn't have to chase developers for bug fixes or project updates. We keep you in the loop.",
       },
       {
-        title: "Long-Term Technical Partnership",
-        text: "Our involvement doesn't have to stop after launch. We can continue supporting your application through maintenance, optimization, upgrades, and feature development as your Flutter product evolves.",
-        icon:"/images/cost-effective-icn.png",
+        title: "Pick a Team Size That Fits",
+        icon: "/images/dedicated-teams.png",
+        text: "You may need one Flutter developer to strengthen your existing team, or a few experts to build a whole product. Our ways of working let you talk through the people and setup that match what you need now.",
+      },
+      {
+        title: "Keep Control of Your Product",
+        icon: "/images/transparency-Integrity-icn.png",
+        text: "Your application is a part of your business, so making sure you own it and can manage it is important. We make sure that from the start, you have arrangements for getting the source code, access to the code repository, full documentation, and ownership of the intellectual property. Every handover requirement is agreed upon in advance, so you know exactly what to expect.",
+      },
+      {
+        title: "Consistent Technical Partner",
+        icon: "/images/android-app-consulting.png",
+        text: "After your product launches, you might need features, system integrations, or technical upgrades. We offer development and maintenance so you can keep working with the same team that built your application. There's no need to start over with a provider or explain the full history of your product again. You stay in control. Your app stays in good hands.",
       },
     ],
   },
@@ -1645,12 +1652,12 @@ const mvpappdevelopment: ServicePage = {
   hero: {
     h1: "MVP App Development Company",
     h2: "Have an Idea Worth Testing?",
-    text: "We turn it into a focused MVP that gets in front of real users faster without wasting time or budget on features you don't need yet. Our MVP app development services help startups, SaaS companies, and growing businesses validate ideas, gather real feedback, and build a strong foundation for the next stage. We focus on the features that prove your concept, not a bloated first release.",
+    text: "DevApp Grid's dedicated developers help you turn your idea into a functional minimum viable product with features that work in practice. You don't need to look for another app development company in Los Angeles. We help you launch your first release and prepare your MVP for practical use.",
     points: [
-      "Launch in 6–8 Weeks",
-      "Focused MVP Scope",
+      "Clickable Prototype & UI/UX Design",
+      "Core Feature Development & Integration",
+      "QA Testing Before Launch",
       "100% NDA & IP Protection",
-      "US-Based Team",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -1675,7 +1682,7 @@ const mvpappdevelopment: ServicePage = {
 
   trusted: {
     title: "An MVP App Development Company USA Businesses Trust",
-    text: "We are a certified software development company delivering enterprise solutions across 15+ industries and 23+ countries. From mid-market US companies to fast-growing startups, we bring the expertise and process discipline to deliver MVP app development that actually gets used.",
+    text: "We bring product thinking and software engineering together to help businesses move from an initial idea to a working application. Our team handles the critical stages of MVP development, including technical planning, architecture selection, interface design, backend engineering, and deployment. Whether you're introducing a new digital service or testing a business model, we build with the technical groundwork needed to support your product beyond its first release.",
   },
 
 stats: [
@@ -1699,7 +1706,7 @@ stats: [
 
   whyChoose: {
     title: "Why Choose Our MVP App Development Services?",
-    text: "Your first product doesn't need every feature; it needs the right ones. We help you test your idea with a focused MVP, learn from real users, and make confident product decisions before committing to a larger investment. From startups and SMBs to established businesses across the USA, our MVP team turns product concepts into lean, purposeful applications built around the core user journey. You stay involved throughout the process while we handle the strategy, design, development, and launch. Whether you're planning a mobile MVP, web MVP, or hybrid product, we shape the build around your vision, audience, and timelines so you can launch smarter, learn faster, and scale with purpose.",
+    text: "Getting an early-stage product right takes more than reducing a feature list. It takes sound technical decisions, a clear development roadmap, and an understanding of what your first release needs to accomplish. Our MVP app development services bring product planning, UI/UX design, frontend and backend engineering, and quality assurance into one coordinated process. We help businesses choose suitable technology stacks, define application architecture, plan essential integrations, and avoid development decisions that could create unnecessary complexity later. Whether you need an MVP for a SaaS platform, an on-demand application, a marketplace, or a business management solution, we tailor the development approach to its functionality and technical demands. You get a team that considers usability, security, system performance, and integration requirements from the outset, giving your product a solid technical foundation rather than a rushed first build.",
     image: "/images/app-idea-DevApp.jpg",
     imageAlt: "MVP app development services",
   },
@@ -1723,94 +1730,94 @@ stats: [
 
   services: {
     title: "Custom MVP App Development Services We Offer",
-    text: "At DevApp Grid, we help startups and growing companies across the USA turn promising concepts into focused, market-ready MVPs. From web platforms to mobile products, we build only what you need to test, learn, and move forward with confidence.",
+    text: "Every app has a different job to do, so its first version should be built around that job. We develop MVPs for web, mobile, SaaS, AI-based products, and online marketplaces. Whether you're building a tool for businesses or an app for everyday users, we work out the essential screens, user roles, workflows, and integrations needed to make the product usable. Here are the types of MVP applications we can build.",
     cards: [
       {
-        title: "Web Application MVP",
+        title: "Web Application MVP Development",
         icon: '/images/mad-icn.png.webp',
-        text: "We develop responsive web MVPs for platforms such as customer portals, business tools, dashboards, and online services. The focus stays on your primary user journey, giving you a functional product that can reach early users quickly, collect valuable feedback, and prove your concept without unnecessary development.",
+        text: "Need a web platform that people can actually use, rather than just a set of demo screens? We build web application MVPs with working user accounts, interactive dashboards, admin panels, forms, and backend functionality. Depending on your product, this could be a booking portal, a customer management tool, an internal business system, or an online service where users can register and manage their activities.",
       },
       {
         title: "AI-Powered MVP Development",
         icon: '/images/custom-app-icn.png',
-        text: "AI can make an MVP smarter, but it shouldn't make it unnecessarily complicated. We help identify practical opportunities for AI, such as automation, personalized recommendations, intelligent search, or predictive insights, and integrate only the capabilities that improve the actual user experience.",
+        text: "If AI is central to your product, we can help turn that capability into something users can work with. Our AI MVP development covers applications with AI chatbots, document processing, recommendation engines, intelligent search, and automated workflows. We also handle model and API integrations, prompt workflows, and the interface through which users interact with AI-generated results.",
       },
       {
         title: "SaaS MVP Development",
         icon: '/images/app-iIntegration-icn.png',
-        text: "A SaaS MVP needs a strong foundation from the start. We develop streamlined onboarding, user authentication, core workflows, subscription-ready functionality, and scalable architecture so your product can support early customers today and grow with your business tomorrow.",
+        text: "For a SaaS product, the first release needs to handle more than a single user account. We develop SaaS MVPs with user registration, role-based access, subscription plans, billing integrations, account settings, and the main features customers will pay to use. We can also set up a multi-tenant architecture, so different businesses can use the same platform while keeping their accounts and data separate.",
       },
       {
         title: "Marketplace MVP Development",
         icon: '/images/android-app-porting-icn.png',
-        text: "We build focused marketplace MVPs around the interaction that matters most: connecting buyers and sellers, showcasing listings, managing requests, and enabling transactions. Whether you're launching a product marketplace, service platform, or niche exchange, we prioritize the core functionality needed to test demand and prove your business model.",
+        text: "A marketplace has to work for both sides of the transaction. We develop marketplace MVPs with separate buyer and seller accounts, product or service listings, search filters, order management, messaging, and payment gateway integration. For service marketplaces, we can also include booking requests, provider availability, and order status updates. The feature set depends on how buyers and sellers are expected to interact on your platform.",
       },
       {
-        title: "Mobile App MVP iOS & Android",
+        title: "Mobile App MVP Development for iOS & Android",
         icon: '/images/svg/ios-os-icn.svg',
-        text: "We create streamlined MVPs for iOS and Android that focus on the functionality your audience needs most. From intuitive interfaces and essential features to testing and app store readiness, we build a practical first release designed to help you validate your idea and prepare for what's next.",
+        text: "We build mobile MVPs for businesses that want to put their product directly into users' hands. This includes account registration, user profiles, push notifications, in-app payments, location services, and other mobile-specific functionality. We can develop native applications for iOS and Android, with the development approach based on your device requirements, preferred technology, and available budget.",
       },
       {
         title: "Cross-Platform MVP Development",
         icon: '/images/svg/NativeAndroid.svg',
-        text: "Need to reach both iOS and Android users without doubling your development effort? We use frameworks such as Flutter and React Native to create cross-platform MVPs from a unified codebase, helping you launch efficiently while maintaining a consistent experience across devices.",
+        text: "If you want your app available on both iOS and Android, cross-platform development can be a practical option. Using Flutter or React Native, we build applications from a shared codebase while accounting for platform-specific navigation, screen layouts, permissions, and device behavior. This approach can reduce the effort involved in maintaining two separate applications while giving users on both platforms access to the same core features.",
       },
       {
         title: "MVP-to-Product Development",
         icon: '/images/svg/fluter-icn-tab.svg',
-        text: "An MVP is only the beginning. Once your concept gains traction, we help transform the validated product into a more complete solution by prioritizing new features, improving architecture, strengthening performance, and creating a roadmap for sustainable growth.",
+        text: "Once your MVP is in use, the next development work should come from what the product needs, not simply a growing feature list. We can extend the existing application with new user roles, additional modules, payment options, reporting tools, and third-party integrations. We also review the existing codebase and database structure before making larger changes, so new functionality fits properly into the application you already have.",
       },
       {
         title: "MVP Consulting & Strategy",
         icon: '/images/svg/net.svg',
-        text: "Our MVP strategy goes beyond launch. We help define the right feature scope, assess user feedback, identify friction points, and determine what should come next. With a focus on usability, performance, and measurable outcomes, we help you turn early market signals into smarter product decisions and a stronger roadmap.",
+        text: "Not sure which features belong in your first release or which technology would suit your application? Our MVP consulting covers feature prioritization, technical feasibility, competitor research, user-flow planning, and technology selection. We help turn broad requirements into a development scope with defined screens, user roles, integrations, and technical requirements. You'll have a clearer picture of what needs to be built before development begins.",
       },
     ],
   },
 
   whyUs: {
-    title: "Why US Businesses Choose DevApp Grid for MVP App Development",
-    text: "Launching an MVP takes more than fast development. You need a partner who can protect your idea, make smart technology decisions, stay aligned with your goals, and help you learn from the market after launch. DevApp Grid brings all of that together with a practical, business-focused approach to MVP development.",
+    title: "Why Companies Choose DevApp Grid for MVP Development",
+    text: "Handing your product idea over to a development team takes trust. You need people who listen to what you have in mind, understand why each feature matters, and take the time to get familiar with your business. That's important because every decision, from the way a feature works to how users move through the app, can affect the final product. You want a team that takes your ideas seriously and gives your project the attention it deserves.",
     cards: [
       {
-        title: "Complete IP Ownership",
-        icon: '/images/data-protection-icn.png',
-        text: "Your product remains yours. We establish confidentiality from the start and transfer the agreed source code and intellectual property to you upon project completion.",
+        title: "Business Operations",
+        icon: "/images/easy-commution-icn.png",
+        text: "Your project is planned around your business needs and company functions from the start. Even the smallest change to the checkout procedure, customer account, or your internal processes is tested at every step.",
       },
       {
-        title: "Strong US Presence",
-        icon: '/images/easy-commution-icn.png',
-        text: "With a presence across key US markets, DevApp Grid makes collaboration easier through convenient communication and in-person meetings when required.",
+        title: "Your Opinion Matters",
+        icon: "/images/letdiscuss-icon.png.webp",
+        text: "Whether you have a complete, well-planned structure for your application or just some ideas, we handle the rest. We always leave room for discussion, and your suggestions are considered in decisions about features, design, and technology.",
       },
       {
-        title: "Agile Development",
-        icon: '/images/on-time-icn.png',
-        text: "Short development cycles keep your MVP flexible. You can review progress, share feedback, and make informed adjustments throughout the build.",
+        title: "User Experience",
+        icon: "/images/custom-dp-icn.png",
+        text: "Our UI/UX designers create functional touch interactions, smooth animations, clear navigation, typography, and appropriate page layouts. Your MVP should feel like an app rather than a mobile browser, so you get smooth transitions, fast-loading pages, and installation prompts for an experience without complications.",
       },
       {
-        title: "Faster Market Entry",
-        icon: '/images/cost-effective-icn.png',
-        text: "We prioritize the functionality needed to validate your concept, helping you move from idea to a usable MVP in as little as 6\u20138 weeks.",
+        title: "Security and Privacy",
+        icon: "/images/data-protection-icn.png",
+        text: "Our expert developers set permissions for features such as camera access, notifications, cookies, geolocation, and gallery. We work to keep personal data confidential and apply security principles such as user authentication, session management, access control, and HTTPS connections.",
       },
       {
-        title: "Future-Ready Technology",
-        icon: '/images/custom-dp-icn.png',
-        text: "We use modern technologies such as Flutter, React Native, Node.js, and cloud platforms to create MVPs that can evolve without forcing you to rebuild from scratch.",
+        title: "Strategic Architecture",
+        icon: "/images/dedicated-teams.png",
+        text: "As your MVP gets more traffic, it should be able to handle more requests, user data, and background processes. We tailor the backend, APIs, database design, and cloud infrastructure to your application's expected load. We also factor in caching, service workers, and content delivery so the application stays responsive as usage increases.",
       },
       {
-        title: "Support After Launch",
-        icon: '/images/dedicated-teams.png',
-        text: "Our involvement continues beyond deployment. We help resolve issues, monitor performance, and improve the MVP as real user feedback starts shaping your product.",
+        title: "Insightful Analytics",
+        icon: "/images/quality-first-icn.png",
+        text: "Understanding how visitors use your MVP helps you make informed decisions about your product. We can incorporate analytics software that tracks page visits, app installs, user paths, feature utilization, conversion events, and repeat visitors.",
       },
       {
-        title: "Clear Communication",
-        icon: '/images/quality-first-icn.png',
-        text: "No black box development. You receive regular updates, clear timelines, and direct access to the team working on your product.",
+        title: "Always a Priority",
+        icon: "/images/on-time-icn.png",
+        text: "A feature that seemed essential at first may lose its importance once you have used the product or its other features. We take this into account and make sure the right changes are made within scope.",
       },
       {
-        title: "Business-Driven Product Decisions",
-        icon: '/images/letdiscuss-icon.png.webp',
-        text: "Every feature has a reason to exist. We align your MVP with the outcome you're pursuing, whether that's market validation, early traction, investor interest, or a foundation for growth.",
+        title: "Trustworthiness",
+        icon: "/images/cost-effective-icn.png",
+        text: "Once your clients start using the MVP we developed, you will be able to see what should be improved or added. There may be problems to fix or additional features to build. Get in touch with us to continue working on your project.",
       },
     ],
   },
@@ -1832,14 +1839,14 @@ stats: [
 };
 const smartwatchappdevelopment: ServicePage = {
   hero: {
-    h1: "Apple Watch App Development Services by DevApp Grid",
+    h1: "DevApp Grid’s Apple Watch App Development Services",
     h2: "We Always Keep Track of Innovative Ideas for New Apps",
-    text: "DevApp Grid helps businesses turn Apple Watch technology into a powerful channel for customer engagement. As an experienced Apple Watch app development company in the USA, we create custom watchOS applications that make brands more accessible through quick, convenient, and meaningful interactions. Our team develops feature-rich Apple Watch apps tailored to different industries, helping businesses extend their digital presence beyond the smartphone. From fitness and healthcare to commerce and lifestyle, DevApp Grid builds wearable experiences that align with your brand and business objectives. With expertise in modern watchOS development, we focus on responsive performance, intuitive interfaces, seamless connectivity, and practical functionality, helping your brand stay closer to customers throughout their day.",
+    text: "DevApp Grid helps businesses bring their ideas to life with custom Apple Watch app development services. As a dedicated Apple Watch app development company in the USA, we build innovative watchOS applications that make everyday interactions faster, simpler, and more convenient. Our developers create tailored wearable solutions that connect seamlessly with iPhones, support your business operations, and deliver useful features right from the user's wrist. Whether you need a fitness tracking app, healthcare solution, productivity tool, or lifestyle application, we develop Apple Watch apps around your specific requirements. From intuitive watchOS interfaces and real-time notifications to health data integration and smooth app performance, we focus on creating reliable experiences that add value to your users and support your business growth.",
     points: [
-      "Experienced developers dedicated to your project",
-      "Custom Apple Watch apps built around your business goals",
-      "Scalable solutions designed for performance and growth",
-      "Flexible engagement models to fit your project requirements",
+      "Skilled Apple Watch developers focused on delivering quality wearable applications",
+      "Custom watchOS development aligned with your business needs and objectives",
+      "Seamless iPhone connectivity for a consistent experience across Apple devices",
+      "Scalable app solutions built to support evolving features and user demands",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -1894,74 +1901,74 @@ stats: [
 
   process: {
     title: "Apple Watch App Development Process",
-    text: "We follow a focused development workflow designed specifically for wearable experiences, ensuring your Apple Watch app is purposeful, intuitive, and ready to perform in real-world use.",
+    text: "Building an Apple Watch app requires more than adapting an iPhone interface to a smaller screen. We follow a six-step development process that covers everything from defining watch-specific functionality to testing, release, and ongoing improvements.",
     steps: [
       {
-        title: "Strategy & Consultation",
+        title: "Requirement Analysis & Planning",
         icon: '/svg/proces-icon-1.svg',
-        text: "We begin by understanding your product vision, target users, business objectives, and the role your Apple Watch app will play within your broader ecosystem. Through ongoing collaboration, we define the right functionality, user flows, and technical direction before development begins.",
+        text: "We identify what your Apple Watch app needs to accomplish, which features should be available on the watch, and what information needs to sync with the paired iPhone. This stage also covers technical requirements, platform limitations, and the development roadmap.",
       },
       {
-        title: "Apple Watch UI/UX Design",
+        title: "Interface Design & Prototyping",
         icon: '/svg/proces-icon-2.svg',
-        text: "Our designers create interfaces specifically for the Apple Watch's compact screen and glance-based interactions. We focus on clear information hierarchy, effortless navigation, and quick actions to make every interaction feel natural and purposeful.",
+        text: "We map out screen layouts, navigation, buttons, notifications, and quick interactions using Apple Watch design guidelines. Interactive prototypes help establish how users will access features and complete actions on the watch.",
       },
       {
-        title: "Apple Watch App Development",
+        title: "watchOS App Development",
         icon: '/svg/proces-icon-3.svg',
-        text: "Our developers turn the approved designs into a fully functional Apple Watch application using modern Apple technologies and development practices. We focus on responsive performance, device compatibility, seamless connectivity, and functionality that can adapt as your product evolves.",
+        text: "Our developers build the application using Swift, SwiftUI, and relevant Apple frameworks. This includes implementing app functionality, Watch Connectivity, API integrations, notifications, and other device-specific capabilities.",
       },
       {
-        title: "Quality Assurance",
+        title: "Integration & Synchronization",
         icon: '/svg/proces-icon-4.svg',
-        text: "Before launch, our QA team puts your Apple Watch app through detailed testing to identify usability issues, functional errors, compatibility concerns, and performance gaps. We refine every critical interaction to help ensure a smooth and dependable user experience.",
+        text: "We connect the Apple Watch app with its companion iPhone application and the required backend services. Our team configures data exchange, background updates, authentication, and third-party integrations to support consistent information across connected devices.",
       },
       {
-        title: "Product Release & App Store Launch",
+        title: "Testing & App Store Submission",
         icon: '/svg/proces-icon-5.svg',
-        text: "Once your Apple Watch application meets our quality standards, we prepare it for release and guide the submission process for the App Store. From final checks to launch readiness, we help make the transition from development to market as seamless as possible.",
+        text: "We test the application across supported Apple Watch devices and watchOS versions, checking functionality, screen layouts, connectivity, battery usage, and performance. Once everything is ready, we prepare the app for App Store submission.",
       },
       {
-        title: "Maintenance & Updates",
+        title: "Post-Launch Maintenance",
         icon: '/svg/proces-icon-6.svg',
-        text: "Our support doesn't end after launch. We provide ongoing maintenance to resolve technical issues, improve performance, maintain compatibility with new Apple updates, and introduce enhancements as your product evolves.",
+        text: "After release, we address reported issues, monitor application performance, and update the app for new watchOS releases. We also implement feature improvements and compatibility changes as your product requirements grow.",
       },
     ],
   },
 
   services: {
     title: "Apple Watch App Development Services",
-    text: "Build a wearable experience that adds real value to your mobile product. Our Apple Watch app development services cover the strategy, design, development, integration, and ongoing optimization needed to create intuitive apps that are built for quick, convenient interactions and meaningful business outcomes.",
+    text: "Bring your app's most useful features to the Apple Watch, where users can access information and complete everyday actions without constantly reaching for their phones. We develop wearable applications with watchOS-specific functionality, iPhone connectivity, health data integration, notifications, and other features based on your product requirements.",
     cards: [
       {
         title: "Custom Apple Watch App Development",
         icon: '/images/custom-app-icn.png',
-        text: "Every business has different goals. We develop tailored Apple Watch applications around your workflows, audience, and functionality, helping you create a wearable experience that adds real value to your brand.",
+        text: "Develop an Apple Watch application around the features your product needs. We build standalone watchOS apps and companion applications with custom functionality, real-time information, interactive controls, and connectivity with existing iOS applications.",
       },
       {
         title: "Apple Watch UI/UX Design",
         icon: '/images/android-app-consulting.png',
-        text: "We design clean, glanceable interfaces that make important information easy to understand and actions easy to complete without overwhelming the limited screen space.",
+        text: "Designing for Apple Watch requires a different approach than designing for mobile screens. We create watchOS interfaces using SwiftUI, clear navigation, readable typography, complications, and simple interactions that make information accessible at a glance.",
       },
       {
         title: "Apple Watch App Upgrades",
         icon: '/images/app-upgrade-icn.png',
-        text: "Technology and user expectations keep changing. We enhance your existing app with new capabilities, improved functionality, and performance updates to keep the experience relevant.",
+        text: "Give your existing watchOS application access to newer Apple Watch capabilities. We work on watchOS compatibility, interface updates, new feature implementation, SwiftUI migration, and improvements to existing app functionality.",
       },
       {
         title: "Apple Watch Support & Maintenance",
         icon: '/images/letdiscuss-icon.png.webp',
-        text: "Keep your application reliable after launch with ongoing technical support, performance monitoring, troubleshooting, compatibility updates, and feature improvements.",
+        text: "Keep your application compatible with changing watchOS versions and Apple Watch devices. Our maintenance services cover software updates, API compatibility, connectivity issues, notification delivery, data synchronization, and ongoing technical assistance.",
       },
       {
         title: "Apple Watch App Security",
         icon: '/images/android-app-porting-icn.png',
-        text: "Protect sensitive user and business information with security-conscious development practices, including appropriate authentication, encryption, secure data handling, and protected integrations.",
+        text: "Protect the information exchanged between your Apple Watch, iPhone, and connected services. We implement secure authentication, Keychain-based credential storage, encrypted communication, and appropriate permissions for accessing sensitive user data.",
       },
       {
         title: "Apple Watch Bug Fixing",
         icon: '/images/letdiscuss-icon.png.webp',
-        text: "Identify and eliminate issues before they impact users. Our team troubleshoots functional and performance problems, tests fixes across supported scenarios, and works to keep your application running smoothly.",
+        text: "Fix technical issues that affect how your wearable application works. We troubleshoot app crashes, Bluetooth connectivity problems, delayed notifications, synchronization failures, interface glitches, and unexpected behavior across different Apple Watch models.",
       },
     ],
   },
@@ -7178,11 +7185,11 @@ stats: [
 const hiresoftwaredevelopers: ServicePage = {
   hero: {
     h1: "Hire Dedicated Software Developers",
-    h2: "Pre-Vetted Experts, Dedicated & In-House Software Programmers",
-    text: "Bring your software ideas to life with DevApp Grid's dedicated team of skilled software developers. Our in-house experts create reliable, scalable, and innovative software solutions tailored to your business needs. With a focus on quality, performance, and affordability, DevApp Grid helps businesses overcome complex challenges through custom software development.",
+    h2: "Find the Right Developers to Build Your Next Big Idea",
+    text: "At DevApp Grid, we connect businesses with talented software developers who bring technical expertise and innovative thinking to every project. Whether you need support for a new application or an experienced team to manage complex development tasks, our dedicated professionals are ready to turn your vision into reality.",
     points: [
-      "Experienced Software Developers",
-      "Successfully Delivered 1500+ Projects",
+      "On-Time Delivery",
+      "Cost-Effective Hiring",
     ],
     primaryBtn: { label: "Contact Us", href: "/contact-us" },
     secondaryBtn: { label: "See Our Work", href: "/portfolio" },
@@ -7206,8 +7213,8 @@ const hiresoftwaredevelopers: ServicePage = {
   },
 
   trusted: {
-    title: "Why DevApp Grid?",
-    text: "From initial research and planning through design, development, quality assurance, and deployment, DevApp Grid manages every stage of the software development journey. Our in-house team provides end-to-end expertise to create reliable digital products that deliver lasting business value.",
+    title: "Why Choose DevApp Grid?",
+    text: "DevApp Grid is your reliable technology partner for hiring dedicated software developers who understand your business goals and turn ideas into effective digital solutions. Our team combines technical knowledge, practical experience, and a problem-solving mindset to deliver software that meets your expectations. We prioritize transparent communication, flexible engagement, timely project delivery, and high-quality development standards. Whether you're a startup or an established business, we provide the right development expertise to help you innovate, scale, and stay ahead in the competitive digital world.",
   },
 
 stats: [
@@ -7219,19 +7226,19 @@ stats: [
 ],
 
   about: {
-    title: "Hire Software Developers for Your Business Needs",
+    title: "Hire Software Developers on Your Terms",
     paragraphs: [
-      "DevApp Grid is a trusted software development company delivering innovative and scalable software solutions for businesses across different industries. Our experienced team of software developers works closely with startups, enterprises, and growing brands to turn ideas into high-performing digital products.",
-      "We begin every project by understanding your business objectives, technical requirements, target audience, and expected outcomes. This detailed approach allows our team to build solutions that align with your vision and provide real business value.",
-      "Our developers follow a structured and quality-focused process throughout design, development, testing, and deployment. When you hire software developers from DevApp Grid, you get access to skilled professionals, efficient development practices, and cost-effective solutions tailored to your requirements.",
+      "Need extra developers to manage your software project? DevApp Grid gives you the flexibility to hire software developers based on your project scope, technology stack, and workload. Whether you need a frontend developer to build responsive interfaces, a backend specialist to manage application logic, or a full-stack developer to handle both sides of development, you can find the right technical expertise for your requirements.",
+      "Our hiring model allows you to work with dedicated developers without going through the lengthy process of recruiting and managing an in-house team. You can choose developers with experience in your preferred technologies, assign them specific development tasks, and maintain direct communication throughout the project. From web applications and enterprise software to custom business platforms and API integrations, our developers work on the technical requirements that matter to your business.",
+      "With DevApp Grid, you have the option to expand your development team, fill skill gaps, or hire dedicated resources for ongoing projects. You stay involved in development priorities while our professionals take care of coding, functionality, bug fixing, testing, and technical improvements.",
     ],
     image: "/images/software-de-right.jpg",
     imageAlt: "Hire dedicated software developers USA from DevApp Grid",
   },
 
   hiring: {
-    title: "Hire Dedicated Developers from an In-House Team",
-    text: "DevApp Grid provides flexible engagement options for custom software, web, and mobile application development, including Full-time, Hourly, and Project-based models. Choose the model that best fits your project scope, timeline, and resource requirements.",
+    title: "Flexible Hiring Models to Match Your Development Needs",
+    text: "Choose a hiring model that fits your project requirements, budget, and timeline. Whether you need ongoing development support, help with specific tasks, or a complete project delivered within a fixed scope, we offer flexible engagement options to keep your work moving forward.",
     plans: [
       {
         title: "Full-Time Hiring",
@@ -7285,32 +7292,32 @@ stats: [
   },
 
   highlights: {
-    title: "Why Hire Dedicated Software Developers From DevApp Grid?",
-    text: "Businesses choose DevApp Grid for our combination of technical expertise, flexible engagement models, transparent communication, and commitment to delivering software that supports real business objectives. Here are some key benefits of working with our dedicated development team.",
+    title: "Hire Our Software Development Company for Your Next Project",
+    text: "Turn your software requirements into a working solution with DevApp Grid. Our development team combines technical expertise, practical industry experience, and a structured approach to build software that fits your business operations. From initial planning to deployment, we handle every stage of development.",
     items: [
       {
-        title: "On-Time Delivery",
-        text: "DevApp Grid follows organized development processes and clear project milestones to help ensure software projects stay on schedule and progress smoothly from planning to deployment.",
+        title: "Skilled Software Developers",
+        text: "Work with developers experienced in different programming languages, frameworks, and technologies. Our team handles complex requirements across web, mobile, desktop, and enterprise software projects.",
       },
       {
-        title: "Client-Centric Approach",
-        text: "We keep your business goals and project requirements at the center of every decision, building long-term partnerships through collaboration, transparency, and dependable service.",
+        title: "Solutions Built Around Your Requirements",
+        text: "Get software designed for your actual business processes instead of adjusting your operations to fit ready-made tools. We develop custom features, workflows, and integrations based on your project scope.",
       },
       {
-        title: "Faster Time to Market",
-        text: "Our experienced developers use modern frameworks, tools, and efficient workflows to accelerate development while maintaining quality and performance.",
+        title: "Modern Technology Stack",
+        text: "We use established development technologies and frameworks to build reliable software. Our technology choices depend on your application type, performance requirements, security needs, and future expansion plans.",
       },
       {
-        title: "Cost-Effective Development",
-        text: "DevApp Grid offers practical and scalable development solutions designed to provide strong value for startups, small businesses, and established enterprises.",
+        title: "Complete Development Team",
+        text: "Access the expertise of developers, UI/UX designers, project managers, and QA specialists under one development setup. Each team member contributes to the project according to their role and technical responsibilities.",
       },
       {
-        title: "Dedicated Project Manager",
-        text: "A dedicated project manager coordinates communication, priorities, timelines, and development activities so you always have a clear point of contact throughout the engagement.",
+        title: "Transparent Project Estimation",
+        text: "Understand the expected development cost, timeline, and project scope before work begins. We break down requirements and development efforts to provide a clear estimate without leaving important project details uncertain.",
       },
       {
-        title: "Professional Developers",
-        text: "Our development team brings experience across multiple technologies and industries, helping businesses create secure, scalable, and high-performing software products.",
+        title: "Post-Launch Technical Support",
+        text: "Continue improving your software after its initial release with ongoing technical assistance. We handle bug fixes, feature enhancements, performance improvements, and updates as your business requirements change.",
       },
     ],
   },
@@ -7366,27 +7373,48 @@ stats: [
   },
 
   whyUs: {
-    title: "Why Companies Partner With DevApp Grid",
+    title: "Why Should You Choose Us?",
+    text: "Building software involves several decisions, from choosing the right technology stack to defining features, handling integrations, and planning future growth. At DevApp Grid, we work through these requirements with you, taking care of the technical development while keeping the software aligned with your business operations and objectives.",
     cards: [
       {
-        title: "Unparalleled Designs",
-        icon:'/images/transparency-Integrity-icn.png',
-        text: "DevApp Grid combines modern design principles with the latest creative tools to build visually engaging interfaces and digital experiences that connect with users and strengthen your brand.",
+        title: "Custom Software Development",
+        icon: '/images/custom-app-icn.png',
+        text: "Every business has its own processes, and its software should reflect them. We develop tailored solutions based on your workflows, user requirements, and operational needs, whether you need business management software, enterprise applications, customer portals, or a specialized platform.",
       },
       {
-        title: "Dedicated Teams",
-        icon:'/images/in-house-team.png',
-        text: "DevApp Grid provides access to a dedicated pool of skilled software professionals with expertise across modern technologies. Our team collaborates closely with clients to deliver reliable solutions, consistent performance, and high-quality development outcomes.",
+        title: "Data Security",
+        icon: '/images/data-protection-icn.png',
+        text: "Software often handles confidential business records, customer details, and sensitive transactions. We incorporate security measures such as user authentication, role-based access, data encryption, and secure database management to protect information against unauthorized access.",
       },
       {
-        title: "Powerful Codes",
-        icon:'/images/cs-ui-ux-design-icn.png',
-        text: "Our developers use proven programming languages, frameworks, and development practices to create clean, maintainable, secure, and high-performing code for every software project.",
+        title: "Cross-Platform Compatibility",
+        icon: '/images/cs-ui-ux-design-icn.png',
+        text: "Your software should work reliably across the devices and operating systems your users depend on. We develop applications for web, desktop, Android, and iOS platforms, considering device specifications, screen sizes, operating system requirements, and platform-specific functionality.",
       },
       {
-        title: "Seamless Communication",
-        icon:'/images/fixbg-icn-em.png',
-        text: "DevApp Grid keeps clients informed throughout the development lifecycle with clear updates, collaborative discussions, and accessible communication through calls, email, and video meetings.",
+        title: "Project Communication",
+        icon: '/images/fixbg-icn-em.png',
+        text: "You should have a clear picture of how your software is progressing throughout development. We share project updates, discuss completed milestones, review functionality, and address important decisions with you so that the development stays aligned with the agreed requirements.",
+      },
+      {
+        title: "Software Testing",
+        icon: '/images/app-testing-icn.png',
+        text: "Before releasing the software, we test its core functionality, user workflows, integrations, and overall performance. Our QA team checks how different features work together, identifies technical issues, and fixes errors to ensure the software is ready for real-world use.",
+      },
+      {
+        title: "Ongoing Support & Maintenance",
+        icon: '/images/letdiscuss-icon.png.webp',
+        text: "Software requires attention even after deployment. We provide technical assistance to resolve bugs, address performance issues, install updates, and make changes as your business requirements or user expectations evolve.",
+      },
+      {
+        title: "Project Cost Estimation",
+        icon: '/images/cost-effective-icn.png',
+        text: "Software development costs depend on the project's scope, technical requirements, features, and complexity. We evaluate the required functionality, development resources, third-party integrations, and estimated timeline to prepare a cost breakdown before development begins.",
+      },
+      {
+        title: "Development Team Collaboration",
+        icon: '/images/in-house-team.png',
+        text: "A successful software project requires coordination between different technical roles. Our developers, designers, project managers, and QA specialists work together to handle individual development tasks, maintain consistency across components, and keep the project aligned with its requirements.",
       },
     ],
   },

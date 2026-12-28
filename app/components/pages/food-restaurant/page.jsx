@@ -18,7 +18,6 @@ import "swiper/css/pagination";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import { useRouter } from "next/navigation";
 import {
-  bottomFeatures,
   slides,
   ServiceSectionData,
   portfolioSlides,
@@ -35,6 +34,225 @@ import {
   faqsData
 } from "../../../../utils/data";
 import Image from "next/image";
+
+// Images data files se aati hain, text yahan hai
+const imageAt = (list, i, key = "image") => list[i % list.length]?.[key];
+
+const heroPoints = [
+  {
+    title: "Direct Food Ordering",
+    description:
+      "Let your customers check out the menu, select meals, add their own notes, and place an order right from your restaurant app.",
+  },
+  {
+    title: "Menu and Food Item Management",
+    description:
+      "Let your restaurant staff manage dishes, descriptions, prices, and ordering options.",
+  },
+  {
+    title: "Order Management",
+    description:
+      "Make it easy for your restaurant staff to verify orders and track them throughout fulfillment.",
+  },
+];
+
+const revenueFeatures = [
+  {
+    title: "Customer Retention Through Promotions",
+    description:
+      "Our restaurant apps give you tools to create discount codes, deals, referrals, and rewards. These incentives encourage customers to come back again and again.",
+  },
+  {
+    title: "Ordering and Payment Flexibility",
+    description:
+      "Give customers options for pickup and delivery orders, and payment options such as cards, digital wallets, and cash on delivery, according to the needs of your business.",
+  },
+  {
+    title: "Customer Communication",
+    description:
+      "Keep in touch with customers through notifications about new menu items, deals, and special offers. Personalized messages help bring customers back and keep your restaurant in mind.",
+  },
+  {
+    title: "Insights Into Sales and Orders",
+    description:
+      "Add valuable tools to your restaurant app that give owners insights into orders and sales to support their business operations.",
+  },
+];
+
+const featureSlides = [
+  {
+    title: "Efficient Menu Management",
+    description:
+      "Keep your restaurant menu updated, presentable, and easy to read and manage from a single dashboard. DevApp Grid’s food delivery application development solutions help you modify dishes, change prices, manage item options, and track availability without complex steps. Your customers always have clear information about what to choose when ordering.",
+    points: [
+      "Instant Menu Updates: Add dishes to the menu, change their prices, edit their descriptions, or delete them with just a click from the dashboard.",
+      "Dish Categorization: Organize your dishes into categories and sub-categories, and create options like size, toppings, additional ingredients, and combinations.",
+      "Item Availability Management: Mark items as available, out of stock, or unavailable. The status is clearly visible in the app and helps avoid orders for unavailable items.",
+      "Menu Performance: Analyze popular items, the most selected options, and order performance through reports, so managers know their customers’ preferences and make better menu decisions.",
+      "Customer Rewards: Offer loyalty points, discounts, special offers, and incentives that customers can earn and use to their advantage.",
+    ],
+  },
+  {
+    title: "Efficient Inventory Management",
+    description:
+      "Monitor your ingredients, stock levels, and supplies in one place. With our restaurant application services, it is easy to manage stock levels, keep records of supplies, and determine which products need replenishment, so your kitchen remains stocked.",
+    points: [
+      "Stock Level Monitoring: Monitor ingredients and supplies from the inventory dashboard. Your employees can identify products running low before it affects kitchen operations.",
+      "Low Stock Alerts: Set minimum stock levels for your ingredients and get alerts when your supply falls below the set level.",
+      "Ingredient Tracking: Track the ingredients required for each menu item and how stock changes as orders are processed, and highlight any wastage.",
+      "Supplier Management: Manage your suppliers, track purchases, and go through your supply orders easily.",
+      "Inventory Reports: See stock movement, ingredient usage, and wastage in reports that help owners identify the most commonly used supplies and wastage issues.",
+    ],
+  },
+  {
+    title: "Native iOS and Android Applications for Restaurants",
+    description:
+      "Your target audience uses different phones and devices, so it is important that your app works on both Android and iOS. Our restaurant application developers create native iOS and Android applications that give customers an easy, functional experience while browsing the menu, placing orders, checking out, and making payments.",
+    points: [
+      "iOS Development: Our developers create applications that follow iOS standards, with UI/UX that meets Apple’s design requirements and helps users navigate and complete payments easily.",
+      "Android Development: We create native Android applications that support various devices and screen sizes and help users browse and place their orders without any hurdles.",
+      "App Design: Our creative designers always keep an eye on functionality. Navigation from the menu to checkout is designed to feel effortless for your customers.",
+      "Mobile Device Features: Our developers integrate features such as location services for delivery addresses, order push notifications, camera access, and chat.",
+    ],
+  },
+  {
+    title: "An App Experience That Will Bring Customers Back",
+    description:
+      "When your app is convenient and easy to use, customers have a good reason to return. At DevApp Grid, we make sure that the UI/UX design of every page is simple and user-friendly.",
+    points: [
+      "Easy Navigation: Help customers search for food items, find information, and browse categories easily.",
+      "Attractive Food Display: Display your cuisines and dishes with high-quality images, accurate pricing, and authentic titles and descriptions.",
+      "Simple Checkout: Give your app a simple, clean checkout that does not ask for unnecessary information.",
+      "Consistent Design: Use a consistent color theme, font styles, buttons, layout hierarchy, alignment, and icons to create a luxurious and sophisticated look.",
+      "Smooth Interaction: Make common tasks easy, such as adding an item to the cart, changing the quantity, and reviewing the order status.",
+    ],
+  },
+].map((item, i) => ({ ...item, id: i + 1, image: imageAt(slides, i) }));
+
+const serviceSections = [
+  {
+    title: "Why Invest in a Restaurant Application?",
+    description:
+      "A restaurant’s own application lets customers explore popular meals and the signature menu, place orders, and complete transactions without any third-party website. Having an app gives you more control over the ordering channel while giving customers an easier experience. Benefits of the investment for your restaurant include:",
+    features: [
+      "Improved Brand Recognition: Your restaurant’s app and brand name are easily available on your customers’ mobile devices.",
+      "More Efficient Ordering: Customers can view the menu, customize their orders, and choose delivery or pickup.",
+      "Less Stress at the Counter: Reduce manual order-taking so your employees can concentrate on cooking.",
+      "Diverse Payment Options: Accept cash, debit and credit cards, and compatible NFC payments such as Apple Pay.",
+      "Insightful Data: Get data on the most ordered dishes.",
+    ],
+  },
+  {
+    title: "Technology Beyond the App: Working Together Behind Your Restaurant",
+    description:
+      "Your restaurant application needs to blend in with the other software you already use rather than making your business dependent on one more standalone platform. DevApp Grid’s restaurant app development solutions connect customer interaction, business software, and your brand.",
+    features: [
+      "CRM & Backend Integration: Integrate your current CRM and business software to keep customer data and other information synchronized.",
+      "Timely Customer Notifications: Update customers about changes in opening times, new menu items, and other restaurant news directly from the app.",
+      "Branding Through the App: Keep your restaurant brand consistent through all customer interactions with a branded application.",
+    ],
+  },
+].map((item, i) => ({
+  ...item,
+  imageUrl: imageAt(ServiceSectionData, i, "imageUrl"),
+  imageAlt: item.title,
+}));
+
+const whyCards = [
+  {
+    title: "Custom Development",
+    description:
+      "A takeaway restaurant and a large dining establishment need different apps. We consider the services and operations in your restaurant, as well as your project requirements, to develop suitable functionality.",
+  },
+  {
+    title: "Security",
+    description:
+      "A restaurant application processes customer profiles, contact information, order history, and payments, and all of it needs protection. During development, we address data storage, user authorization, and the handling of sensitive information.",
+  },
+  {
+    title: "Compatibility",
+    description:
+      "Your customers should be able to use your app on phones running different operating systems. We develop for Android and iOS with the specifics of each platform in mind, adjusting everything from screen layout to device behavior so your app functions properly.",
+  },
+  {
+    title: "Communication",
+    description:
+      "It is important for you to know how your project is progressing. We keep in touch throughout development, discuss important issues, and update you as each section of your app takes shape.",
+  },
+  {
+    title: "Testing",
+    description:
+      "Your application has to perform correctly day after day. We test important features such as browsing the menu, choosing items, ordering, paying, and connecting to external services, so problems can be solved before the application is launched.",
+  },
+  {
+    title: "Support",
+    description:
+      "Our work does not need to stop once the application is live. When your restaurant starts using it, you may need technical assistance to fix bugs or modify the application according to your requirements.",
+  },
+  {
+    title: "Cost Planning",
+    description:
+      "The cost of the application depends on the functionality you need. We evaluate the features, platforms, integrations, and total effort before giving an estimate, so it is clear where the developers’ effort will go.",
+  },
+  {
+    title: "Teamwork",
+    description:
+      "Successful development is based on understanding the project, not just doing tasks. Our developers work according to the demands of your project and coordinate the different parts of the development process.",
+  },
+].map((item, i) => ({ ...item, image: imageAt(services, i) }));
+
+// Image, heading aur tech icons usi project ke portfolioSlides se aate hain (title match hone par)
+const projects = [
+  {
+    match: /manufactur/i,
+    title: "Manufacturing App Development Services",
+    description:
+      "DevApp Grid’s manufacturing app development service helps manufacturers digitize production and properly manage factory operations with connected software solutions. Here are the features you can get from us:",
+    features: [
+      "Manufacturing Execution System",
+      "Production Planning & Scheduling Software",
+      "Inventory & Raw Material Management",
+      "Quality Management Software",
+      "Equipment & Maintenance Management",
+    ],
+  },
+  {
+    match: /fantasy/i,
+    title: "Fantasy App Development Services",
+    description:
+      "Behind every successful fantasy app, there is more than development. It takes a smooth system that handles players, live match data, point calculations, and user transactions reliably. Our fantasy platform brings fans closer to the sport, adds to their enjoyment of cricket, and fuels competition between players. What we can build into your fantasy app:",
+    features: [
+      "User Registration & Player Profiles",
+      "Fantasy Team Creation",
+      "Live Match Data Integration",
+      "Fantasy Points Calculation",
+      "Contests & Leagues",
+      "Live Leaderboards",
+    ],
+  },
+  {
+    match: /immigration/i,
+    title: "Immigration Management Software Development",
+    description:
+      "Our immigration software development service covers the full immigration spectrum. Whether you are a law firm, recruitment agency, or immigration consultant that needs to collect application forms and track visa status, we’ve got it all covered. Our solution is built around your agency’s workflow and includes:",
+    features: [
+      "Immigration Case Management",
+      "Client & Applicant Management",
+      "Document Management",
+      "Visa Application Tracking",
+      "Appointment & Deadline Management",
+      "Automated Notifications & Reminders",
+    ],
+  },
+].map(({ match, ...item }) => {
+  const existing = portfolioSlides.find((s) => match.test(s.title));
+  return {
+    ...item,
+    heading: existing?.heading,
+    image: existing?.image,
+    technologies: existing?.technologies ?? [],
+  };
+});
 
 // Phone: sirf digits, +, space, -, ( ) — "+" sirf shuru mein
 const sanitizePhone = (value) =>
@@ -265,46 +483,35 @@ const handleChange = (e) => {
 
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-snug bg-linear-to-r from-red-500 via-red-800 to-red-900 bg-clip-text text-transparent">
                 Restaurant App Development
-                <br className="hidden sm:block" />
-                Built to Fill Every Table and Every Order
               </h1>
 
+              <h2 className="text-xl md:text-2xl font-bold leading-snug text-black">
+                A Better Ordering Experience Starts With the Way Your Restaurant Works
+              </h2>
+
               <p className="text-base md:text-lg leading-relaxed text-black">
-                Fast, flawless food delivery isn&apos;t a nice-to-have anymore; it&apos;s
-                the baseline customers expect. As a leading restaurant app development
-                company, DevApp Grid helps restaurant owners and food businesses turn that
-                expectation into a growth engine. If you&apos;re serious about scaling your
-                food business, you&apos;re in the right place. Our team knows exactly how to
-                help your food delivery app development project deliver real returns.
+                Every restaurant has some kind of order management system for taking customer
+                orders, changing them, and processing them for pickup or delivery. DevApp Grid
+                provides restaurant app development services for businesses that want to
+                handle all of this through a dedicated app.
               </p>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
-                We&apos;re the partner restaurants turn to when they&apos;re ready to go
-                digital. Our in-house developers focus on one thing: making food ordering
-                and delivery effortless for your customers and your kitchen alike. No
-                glitches, no friction, just a smooth path from craving to doorstep.
-              </p>
-
-              <p className="text-base md:text-lg leading-relaxed text-black">
-                Whether you&apos;re a food startup finding your footing or an established
-                restaurant brand ready to modernize, a well-built app isn&apos;t just
-                convenient, it&apos;s a competitive necessity. Here&apos;s what the right app
-                can do for your business:
+                Our restaurant mobile app development considers both sides of the ordering
+                process. Your customers should be able to find a meal, select it, and order
+                without any complications, and your team should be able to receive every order
+                with its details.
               </p>
 
               <ul className="mt-8 space-y-5 text-lg">
-                <li className="flex items-center gap-1 mb-2">
-                  <ChevronRight size={14} />
-                  Set your brand apart in an increasingly crowded market
-                </li>
-                <li className="flex items-center gap-1 mb-2">
-                  <ChevronRight size={14} />
-                  Combine your culinary strengths with the technology customers now expect
-                </li>
-                <li className="flex items-center gap-1 mb-2">
-                  <ChevronRight size={14} />
-                  Build lasting brand recognition in a space where visibility drives revenue
-                </li>
+                {heroPoints.map((item) => (
+                  <li key={item.title} className="flex items-start gap-2 mb-2">
+                    <ChevronRight size={14} className="mt-1.5 shrink-0" />
+                    <span>
+                      <strong>{item.title}:</strong> {item.description}
+                    </span>
+                  </li>
+                ))}
               </ul>
 
               {/* Action Buttons */}
@@ -507,41 +714,27 @@ const handleChange = (e) => {
                 End-to-End Restaurant App Development, Built to Scale With You
               </h2>
 
-              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed">
-                DevApp Grid has spent years earning its place as a trusted{" "}
-                <strong>restaurant app development company</strong>, working with
-                restaurant owners and food businesses of every size, including startups
-                moving their entire operation online for the first time.
+              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed mb-6">
+                Creating a restaurant application involves several development layers, and
+                each one needs attention to detail in performance, usability, and
+                functionality. As a restaurant app development company in Los Angeles, DevApp
+                Grid brings these elements together through a structured development process.
               </p>
 
-              <br />
-
-              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed">
-                Own a restaurant and want an app engineered for real ROI? Or still
-                searching for a development partner who actually understands your
-                business? Either way, your search stops here. We take the time to learn
-                how your restaurant runs before we write a single line of code because an
-                app built around your actual business is the only kind worth having.
+              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed mb-6">
+                We do not just create application screens and basic functions. Our expert
+                restaurant application developers plan the application architecture, design
+                custom UI/UX, and develop the backend, databases, and APIs so that all the
+                layers interact properly with each other. Our technology stack and approach
+                depend on the complexity of your project and its future needs.
               </p>
 
-              <br />
-
-              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed">
-                Today&apos;s diners expect the convenience of ordering food from anywhere
-                and having it delivered to their door and we help restaurants of every
-                size deliver exactly that. Our{" "}
-                <strong>food ordering app development</strong> solutions are built to
-                simplify operations on both ends: a seamless ordering experience for
-                customers and streamlined backend management for you.
-              </p>
-
-              <br />
-
-              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed">
-                Our on-demand food delivery development team is 400+ professionals strong,
-                all deeply familiar with how the restaurant industry actually works from
-                kitchen operations to the technology that powers modern dining. We&apos;re
-                ready to bring that expertise to your project.
+              <p className="text-sm md:text-base max-w-6xl mx-auto leading-relaxed mb-6">
+                After development, your application goes through functional testing, payment
+                gateway and third-party service integration, data exchange and compatibility
+                checks, performance assessment, user authentication checks, and bug fixing.
+                The DevApp Grid team works to keep all of the systems running smoothly and up
+                to date.
               </p>
             </div>
 
@@ -573,37 +766,30 @@ const handleChange = (e) => {
                 How Restaurants Are Turning Food Apps Into Real Revenue
               </h2>
 
-              <p className="text-sm md:text-base max-w-7xl mx-auto leading-relaxed">
-                Consumer habits shifted permanently once digital ordering became the
-                norm and that shift hasn&apos;t reversed. Customers now expect to order
-                meals from their couch and have them delivered straight to their door.
-                If you&apos;re running a food supply or delivery business, building a
-                platform in the spirit of category leaders like DoorDash or Uber Eats
-                isn&apos;t a stretch goal anymore, it&apos;s table stakes.
+              <p className="text-sm md:text-base max-w-7xl mx-auto leading-relaxed mb-6">
+                Today, a restaurant doesn’t need to rely only on walk-in customers and orders
+                placed through third-party websites. With its own mobile application, it can
+                reach more customers directly, showcase its menu, accept orders, and deliver
+                to the doorstep. DevApp Grid’s skilled developers help restaurants structure
+                their ordering channel and give them better control over the presentation,
+                pricing, and marketing of their products.
               </p>
 
-              <br />
-
-              <p className="text-sm md:text-base max-w-7xl mx-auto leading-relaxed">
-                A well-built food delivery app pays for itself many times over by
-                converting first-time visitors into paying customers to drive repeat
-                orders through smart promotions. The businesses that get the best
-                results are the ones that invest in a custom-built platform designed to
-                reach the right audience quickly, rather than settling for a generic
-                template.
+              <p className="text-sm md:text-base max-w-7xl mx-auto leading-relaxed mb-6">
+                The benefits become clearer as customers begin placing orders. Restaurants can
+                use app-exclusive discounts, reward points, push notifications, and special
+                offers to encourage customers to return. These tools make it easier to promote
+                new dishes, share deals, and stay connected with existing customers. A
+                dedicated mobile app also helps restaurants reduce their reliance on third-
+                party ordering platforms and build direct relationships with their customers.
               </p>
 
-              <br />
-
-              <p className="text-sm md:text-base max-w-7xl mx-auto leading-relaxed">
-                Reaching your specific audience is where the real payoff happens.
-                Building an app that appeals to the millions of people looking for
-                dining or takeout options helps you grow your customer base without
-                added friction on your end. The app does the heavy lifting. DevApp Grid
-                brings deep, hands-on expertise in food delivery app development to
-                clients across the industry, and we&apos;ve distilled it into a
-                development approach built around the essentials that actually drive
-                results.
+              <p className="text-sm md:text-base max-w-7xl mx-auto leading-relaxed mb-6">
+                The right mix of features depends on how a restaurant plans to attract
+                customers and increase orders. At DevApp Grid, we consider the purpose of each
+                feature and how it can contribute to the restaurant’s business goals. Here are
+                some features that can help restaurants encourage more orders and increase
+                sales:
               </p>
             </div>
           </div>
@@ -620,7 +806,7 @@ const handleChange = (e) => {
           </div>
 
           <div className="flex flex-col gap-y-6 px-5">
-            {bottomFeatures.map((item, index) => (
+            {revenueFeatures.map((item, index) => (
               <div key={index} className="flex items-start gap-3">
                 {/* Chevron Right Icon */}
                 <ChevronRight className="w-4 h-4 text-black shrink-0 mt-1" />
@@ -699,14 +885,14 @@ const handleChange = (e) => {
               spaceBetween={0}
               loop={true}
               autoplay={{
-                delay: 3000,
+                delay: 10000,
                 disableOnInteraction: false,
               }}
               pagination={{
                 clickable: true,
               }}
             >
-              {slides.map((slide) => (
+              {featureSlides.map((slide) => (
                 <SwiperSlide key={slide.id}>
                   <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 mb-10 px-5">
                     <div className="w-full lg:w-1/2">
@@ -747,7 +933,7 @@ const handleChange = (e) => {
           </div>
         </section>
         <section className="w-full max-w-7xl mx-auto px-4 py-12 md:py-16 space-y-16 md:space-y-24">
-          {ServiceSectionData.map((item, index) => {
+          {serviceSections.map((item, index) => {
             const isEven = index % 2 === 0;
 
             return (
@@ -809,7 +995,8 @@ const handleChange = (e) => {
               </h2>
 
               <p className="mt-4 text-sm sm:text-base text-black max-w-3xl mx-auto leading-7 faq">
-                Send your requirements to:
+                Let’s improve your dining experiences with custom restaurant app solutions
+                from DevApp Grid’s dedicated developers. Send your requirements to:
               </p>
 
               {/* Contact Box */}
@@ -925,11 +1112,13 @@ const handleChange = (e) => {
               />
 
               <h2 className="mt-5 text-2xl sm:text-3xl md:text-4xl font-bold leading-tight faq">
-                So, We Guess You Want to Talk About Your Project
+                Customized Restaurant Mobile App Development to Drive Your Restaurant’s
+                Success
               </h2>
 
               <p className="mt-4 text-sm sm:text-base text-black max-w-3xl mx-auto leading-7 faq">
-                Send your requirements to:
+                As a top restaurant mobile app development company, DevApp Grid makes dining
+                and meal delivery easy and efficient. Send your requirements to:
               </p>
 
               {/* Contact Box */}
@@ -967,21 +1156,20 @@ const handleChange = (e) => {
             </div>
             <div className="space-y-5 text-black text-sm md:text-base leading-relaxed">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-black leading-tight">
-                Specialized, Qualified Developers Ready for Any Technology Stack
+                Your Restaurant Has a Unique Style. Your App Should Too.
               </h2>
 
               <p>
-                We help businesses find the ideal food app developer for their exact
-                needs. Our process matches our team&apos;s technical capabilities directly
-                to your business requirements, and before hiring, companies can even run a
-                trial assessment with the programmer. Once you&apos;ve approved the right
-                fit, you can kick off a one-week, risk-free trial period.
+                No two restaurant businesses are identical. Some run several branches, some
+                offer several food brands from one location, and others provide dining,
+                takeaway, and delivery.
               </p>
 
               <p>
-                Our developers give your project their full, undivided attention. They
-                effectively become part of your team, giving you a dedicated development
-                resource you can rely on throughout the entire build.
+                The way we develop restaurant apps gives you the freedom to select the
+                features, roles, integrations, and app architecture that suit your specific
+                needs. You won’t pay for features you don’t need. You will receive an app
+                tailored to your current needs and future prospects.
               </p>
             </div>
           </div>
@@ -989,35 +1177,22 @@ const handleChange = (e) => {
         <section className="w-full max-w-7xl mx-auto space-y-12">
           <div className="text-center max-w-5xl mx-auto space-y-6">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-black px-5">
-              How Much Does It Cost to Build a Food Delivery App?
+              What Do You Need for a Restaurant App?
             </h2>
 
             <div className="space-y-4 text-black text-sm md:text-base leading-relaxed px-5">
               <p>
-                The cost of developing a custom food delivery app depends on what you
-                want to build—not simply how many features you want to include. A basic
-                ordering platform will require a very different investment than a
-                full-scale solution with restaurant management, real-time delivery
-                tracking, multiple payment options, and advanced analytics.
+                One restaurant owner might just need a simple application for ordering meals,
+                while another might want customers, kitchen workers, delivery people, and
+                managers to use connected apps. Clearly, these projects do not require the
+                same effort.
               </p>
 
               <p>
-                At DevApp Grid, we assess your business model, target audience, required
-                features, UI/UX complexity, backend architecture, integrations, and
-                technology stack before estimating the development cost. This allows us
-                to create a pricing plan based on your actual requirements rather than
-                forcing your project into a fixed package.
-              </p>
-
-              <p>
-                We also consider your budget, launch goals, scalability requirements, and
-                future expansion plans to recommend the most practical development
-                approach.
-              </p>
-
-              <p>
-                Have a food delivery idea in mind? Talk to our experts for a tailored
-                cost estimate and development roadmap.
+                When it comes to the cost of restaurant app development, DevApp Grid focuses
+                on the software requirements, the systems that should be integrated, and how
+                the app will be used after launch. In other words, we evaluate your actual
+                project needs to provide an estimate for the development.
               </p>
             </div>
           </div>
@@ -1069,13 +1244,15 @@ const handleChange = (e) => {
             loop={true}
             className="portfolio-swiper pb-12"
           >
-            {portfolioSlides.map((slide, index) => (
+            {projects.map((slide, index) => (
               <SwiperSlide key={index}>
                 {/* Fixed height container for uniformity across slides */}
                 <div className="bg-red-50 px-4 sm:px-6 md:px-12 py-8 sm:py-10 h-auto lg:h-155 flex flex-col justify-center">
-                  <h2 className="text-xl sm:text-2xl md:text-4xl font-bold  mb-6 sm:mb-8">
-                    {slide.heading}
-                  </h2>
+                  {slide.heading && (
+                    <h2 className="text-xl sm:text-2xl md:text-4xl font-bold  mb-6 sm:mb-8">
+                      {slide.heading}
+                    </h2>
+                  )}
 
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
                     <div className="flex flex-col justify-center">
@@ -1129,14 +1306,16 @@ const handleChange = (e) => {
                     </div>
                     <div className="flex justify-center items-center">
                       <div className="">
-                        <Image
-                          src={slide.image}
-                          alt={slide.title}
-                          width={800}
-                          height={600}
-                          sizes="100vw"
-                          className="w-full h-full object-contain"
-                        />
+                        {slide.image && (
+                          <Image
+                            src={slide.image}
+                            alt={slide.title}
+                            width={800}
+                            height={600}
+                            sizes="100vw"
+                            className="w-full h-full object-contain"
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -1149,11 +1328,12 @@ const handleChange = (e) => {
           <div className="bg-red-50  p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mt-15">
             <div className="max-w-2xl space-y-3">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-black leading-tight">
-                See How We Turn Your Idea Into an Innovative Product
+                More Than Menu Images and Scrolling. See Our Restaurant App Projects.
               </h2>
               <p className="text-black text-sm md:text-base leading-relaxed">
-                Our portfolio shows why businesses across the USA trust us as
-                one of the best restaurant app development companies.
+                Every restaurant platform has its own way of serving customers. Get a closer
+                look at our portfolio to see the different menu navigation, discovery,
+                checkout, and payment experiences we’ve developed.
               </p>
             </div>
 
@@ -1167,13 +1347,12 @@ const handleChange = (e) => {
           </div>
           <div className="text-center max-w-5xl mx-auto space-y-4 mt-15 mb-10">
             <h2 className="text-4xl sm:text-3xl md:text-3xl font-extrabold text-black px-5">
-              Technology Stack for Custom Food & Restaurant App Development
+              The Tech Stack Behind Modern Restaurant Apps
             </h2>
             <p className="text-black text-sm md:text-base leading-relaxed px-5">
-              Our developers leave no stone unturned to create easy-to-use apps
-              with advanced features for restaurants, delivery drivers, and
-              diners. We work across a wide range of technologies and choose
-              the right ones for each food app we build.
+              You don’t have to worry about the technology. We choose the development
+              frameworks, APIs, cloud-based services, and modern databases that keep your
+              restaurant platform running smoothly.
             </p>
           </div>
         </section>
@@ -1240,12 +1419,13 @@ const handleChange = (e) => {
               />
 
               <h2 className="mt-5 text-2xl sm:text-3xl md:text-4xl font-bold leading-tight faq">
-                We Are a Team of Talented, Experienced, and Certified Designers
-                and Developers.
+                Read More About Our Food Delivery Apps for Restaurants
               </h2>
 
               <p className="mt-4 text-sm sm:text-base text-black max-w-3xl mx-auto leading-7 faq">
-                Let us Build Something Extraordinary.
+                Check out our latest updates and portfolio, or meet our dedicated developers
+                and hear about their experience building apps and software solutions for
+                restaurants and many other niches.
               </p>
 
               <Link
@@ -1264,14 +1444,12 @@ const handleChange = (e) => {
         <section>
           <div className="text-center max-w-1xl mx-auto space-y-5 mt-20 mb-10 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-2xl font-extrabold text-black">
-              Offshore Web, Mobile & Software Development Company
+              Offshore Web, Software, and Mobile Development Company
             </h2>
             <p>
-              DevApp Grid is a leading software, web, and mobile app
-              development company with wide experience in building secure,
-              well-designed technology solutions. We combine deep industry
-              expertise with a carefully planned approach to help your
-              business grow.
+              DevApp Grid is the best mobile application development company in Los Angeles,
+              with over 10 years of experience and a wide variety of successful applications
+              and software services.
             </p>
           </div>
         </section>
@@ -1308,12 +1486,13 @@ const handleChange = (e) => {
         <section>
           <div className="text-center max-w-1xl mx-auto space-y-5 mt-10 mb-10 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-2xl font-extrabold text-black ">
-              Industries We Serve
+              Industries We Cater To
             </h2>
             <p>
-              Over the years, we’ve worked with many kinds of organizations,
-              from large corporations with big teams to local firms across a
-              variety of sectors.
+              With years of experience and a diverse portfolio of applications across
+              different industries, we haven’t limited ourselves to just one sector. Our
+              journey has taken us beyond industry boundaries, allowing us to develop
+              solutions for businesses with different goals, challenges, and requirements.
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-1 mt-8 sm:mt-12">
@@ -1349,18 +1528,19 @@ const handleChange = (e) => {
         <section>
           <div className="text-center max-w-1xl mx-auto space-y-5 mt-13 mb-10 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-2xl font-extrabold text-black">
-              Why Choose Us?
+              Why Should You Choose Us?
             </h2>
             <p>
-              DevApp Grid is a food app development company that builds apps for
-              Android and iPhone. Our team follows a clear, structured process
-              for every client and gives you personal support at every step.
+              Building a restaurant app involves many decisions about functionality,
+              features, and proper implementation. DevApp Grid helps you plan the
+              application carefully, considers every detail of the process, and handles all
+              the technical work for you.
             </p>
           </div>
         </section>
         <section className="max-w-7xl mx-auto px-3 sm:px-5 py-10 sm:py-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 sm:gap-6">
-            {services.map((service, index) => (
+            {whyCards.map((service, index) => (
               <div
                 key={index}
                 className="border border-gray-200 p-6 sm:p-8 transition-all duration-300 hover:border-red-600 hover:shadow-lg"
@@ -1386,12 +1566,14 @@ const handleChange = (e) => {
         <section>
           <div className="space-y-4 text-sm md:text-base text-black leading-relaxed text-center px-5">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-6 leading-snug">
-              Client Testimonials
+              Don’t Just Take Our Word for It
             </h2>
             <p>
-              As a food software development company, our mission has always been
-              to put client happiness first. Here is what some of our clients
-              have to say about working with us.
+              Every restaurant application has a company behind it that trusted its
+              development team with a crucial part of the project. We are very proud of the
+              apps we have developed for food businesses and the connections we made along
+              the way. But instead of saying how great we are, we would like to let our
+              clients tell you.
             </p>
           </div>
         </section>

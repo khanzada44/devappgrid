@@ -27,7 +27,6 @@ import {
   testimonials,
 } from "../../../../utils/data";
 import {
-  datingSolutions,
   slides,
   ServiceSectionData,
   appData,
@@ -37,20 +36,234 @@ import {
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 
+// Images data.ts se aati hain, text yahan hai
+const imageAt = (list, i, key) => list[i % list.length]?.[key];
+
+const solutions = [
+  {
+    title: "General Dating App Development",
+    description:
+      "Our general dating apps accommodate multiple preferences without making things complicated. Our developers build applications where users can create detailed profiles, set age ranges and locations, and express interest through advanced search filters and swipe-based discovery options.",
+  },
+  {
+    title: "LGBTQ+ Dating App Development",
+    description:
+      "We offer features such as flexible identity and profile fields, location-based connections, community moderation tools, and relationship preferences, so members can explore better-suited profiles rather than relying on conventional categories.",
+  },
+  {
+    title: "Interest-Based Dating App Development",
+    description:
+      "Interest-based dating app development gives you interest-led interaction and interest-based profiles. Members can browse by specific requirements, interests, and compatibility, build relationships, and share their favorite activities. These capabilities allow you to build a dating product around a recognizable niche instead of competing solely through conventional profile browsing.",
+  },
+  {
+    title: "Religion-Based Dating App Development",
+    description:
+      "We create religion-based dating apps that help people find partners according to their religious affiliation, cultural traditions, relationship expectations, and personal beliefs. You get faith-oriented registration, value-based matching, private communication, and relationship intention settings, which help members indicate whether they are looking for marriage, a serious relationship, or something more casual.",
+  },
+  {
+    title: "Senior Dating App Development",
+    description:
+      "We build senior dating applications with easy-to-use features. Clear navigation, organized functionality, age-appropriate discovery, account safety management, and simplified profile creation make the app comfortable for older adults. It is a great way to support them in overcoming loneliness and finding companionship.",
+  },
+];
+
+const featureSlides = [
+  {
+    title: "Gamification Elements",
+    description:
+      "Make the dating experience more engaging and interactive with gaming features that encourage users to participate, explore, and connect. Our developers integrate fun activities and reward-based interactions that give users more reasons to return to your app.",
+    points: [
+      "Profile Milestones",
+      "Interactive Match Quests",
+      "Spin-to-Win Rewards",
+      "Achievement Levels",
+      "Engagement Rewards",
+    ],
+  },
+  {
+    title: "Voice/Video Profile Intros",
+    description:
+      "Let users make their profiles more expressive with short voice recordings and video introductions. Instead of relying entirely on photos and written descriptions, members can hear and see potential matches before deciding to connect.",
+    points: [
+      "Voice-Based Introductions",
+      "Video Profile Clips",
+      "Profile Playback Privacy Preferences",
+      "More Informed Matching",
+    ],
+  },
+  {
+    title: "Photo/Video Verification",
+    description:
+      "Add an extra layer of identity checks to your dating platform with photo and video verification. Combining AI-assisted screening with manual review, this feature helps identify suspicious accounts, detect impersonation, and make profile authenticity easier to establish.",
+    points: [
+      "Live Selfie Verification",
+      "AI Image Screening",
+      "Manual Verification Review",
+      "Verified Profile Badges",
+      "Suspicious Account Detection",
+    ],
+  },
+  {
+    title: "Incognito Mode",
+    description:
+      "Give users greater control over their dating experience with an incognito browsing option. This feature lets members explore profiles privately, manage who can discover them, and decide when they want to make their profiles visible to others.",
+    points: [
+      "Private Profile Browsing",
+      "Visibility Preferences",
+      "Selective Profile Exposure",
+      "Discreet Match Discovery",
+      "On-Demand Privacy",
+    ],
+  },
+].map((item, i) => ({ ...item, id: i + 1, image: imageAt(slides, i, "image") }));
+
+const serviceSections = [
+  {
+    title: "AI, AR & Immersive Dating App Development",
+    description:
+      "Our immersive dating apps give you AI-powered dating features and an engaging digital browsing experience. From augmented reality features to machine learning algorithms, members find more ways to interact beyond the traditional profile. Each feature can be chosen around your app idea and audience.",
+    features: [
+      "Smart match ranking and scoring",
+      "AI-integrated dating support",
+      "Machine learning-based recommendations",
+      "3D experiences and virtual dating",
+    ],
+  },
+  {
+    title: "Secure & Scalable Dating App Development",
+    description:
+      "A dating platform needs protection against risks that are specific to online dating: fake profiles, catfishing, romance scams, unsolicited messages, photo misuse, and unwanted location tracking. DevApp Grid develops security features around these challenges, helping you create a dating environment where users can interact with greater confidence while your platform is prepared for growing activity.",
+    features: [
+      "Fake Profile Detection & User Verification",
+      "Dating Profile Privacy Controls",
+      "Safe In-App Messaging",
+      "Catfishing, Harassment & Scam Prevention",
+      "Secure Matchmaking & User Data",
+      "Scalable Dating App Backend",
+      "Privacy Management & Compliance Support",
+    ],
+  },
+].map((item, i) => ({
+  ...item,
+  imageUrl: imageAt(ServiceSectionData, i, "imageUrl"),
+  imageAlt: item.title,
+}));
+
+// Image, heading aur tech icons usi project ke portfolioSlides se aate hain (title match hone par)
+const projects = [
+  {
+    match: /manufactur/i,
+    title: "Manufacturing App Development Services",
+    description:
+      "DevApp Grid’s manufacturing app development service helps manufacturers digitize production and properly manage factory operations with connected software solutions. Here are the features you can get from us:",
+    features: [
+      "Manufacturing Execution System",
+      "Production Planning & Scheduling Software",
+      "Inventory & Raw Material Management",
+      "Quality Management Software",
+      "Equipment & Maintenance Management",
+    ],
+  },
+  {
+    match: /fantasy/i,
+    title: "Fantasy App Development Services",
+    description:
+      "Behind every successful fantasy app, there is more than development. It takes a smooth system that handles players, live match data, point calculations, and user transactions reliably. Our fantasy platform brings fans closer to the sport, adds to their enjoyment of cricket, and fuels competition between players. What we can build into your fantasy app:",
+    features: [
+      "User Registration & Player Profiles",
+      "Fantasy Team Creation",
+      "Live Match Data Integration",
+      "Fantasy Points Calculation",
+      "Contests & Leagues",
+      "Live Leaderboards",
+    ],
+  },
+  {
+    match: /immigration/i,
+    title: "Immigration Management Software Development",
+    description:
+      "Our immigration software development service covers the full immigration spectrum. Whether you are a law firm, recruitment agency, or immigration consultant that needs to collect application forms and track visa status, we’ve got it all covered. Our solution is built around your agency’s workflow and includes:",
+    features: [
+      "Immigration Case Management",
+      "Client & Applicant Management",
+      "Document Management",
+      "Visa Application Tracking",
+      "Appointment & Deadline Management",
+      "Automated Notifications & Reminders",
+    ],
+  },
+].map(({ match, ...item }) => {
+  const existing = portfolioSlides.find((s) => match.test(s.title));
+  return {
+    ...item,
+    heading: existing?.heading,
+    image: existing?.image,
+    technologies: existing?.technologies ?? [],
+  };
+});
+
+const whyCards = [
+  {
+    title: "Dating Experiences Designed Around User Behavior",
+    description:
+      "We sketch the entire dating journey, from account registration and profile creation to finding potential partners, sending likes, matching, and starting conversations. Features such as profile prompts, interest tags, preference filters, and compatibility indicators help users find relevant profiles without complication.",
+  },
+  {
+    title: "Smarter Matchmaking Beyond Basic Swiping",
+    description:
+      "A successful dating platform needs more than a swipe-left or swipe-right interface. We develop matchmaking systems that consider user preferences, age ranges, location, shared interests, relationship goals, and profile activity. AI-assisted recommendations and compatibility scoring can further refine profile suggestions as the platform gathers relevant user interaction data.",
+  },
+  {
+    title: "Dating App UX That Keeps Conversations Moving",
+    description:
+      "We design intuitive interfaces that make profile browsing, matching, and messaging feel effortless. From swipe gestures and match notifications to in-app chat, typing indicators, read receipts, and conversation prompts, every interaction is designed to reduce friction and help users move naturally from discovering someone to starting a conversation.",
+  },
+  {
+    title: "User Verification, Privacy, and Dating Safety",
+    description:
+      "Trust is a major factor in whether users continue using a dating app. We can integrate selfie verification, phone and email authentication, profile reporting, user blocking, photo moderation, and suspicious activity detection. Privacy controls also allow users to manage profile visibility, location-sharing preferences, and personal information, helping create a more controlled dating environment.",
+  },
+  {
+    title: "Monetization That Fits Your Dating Business Model",
+    description:
+      "Your revenue model should support the dating experience rather than interrupt it. We develop flexible monetization systems, including freemium access, premium subscriptions, in-app purchases, and pay-per-feature options. Premium capabilities can include unlimited likes, profile boosts, advanced discovery filters, rewind options, and visibility upgrades, depending on your product strategy.",
+  },
+  {
+    title: "Dating Platforms for Specific Audiences and Communities",
+    description:
+      "Not every dating app should compete for the same audience. We develop niche dating platforms for specific communities and relationship preferences, including faith-based dating, LGBTQ+ dating, senior dating, professional matchmaking, and interest-based communities. Features, profile fields, discovery filters, and community guidelines can be tailored to the expectations of each audience.",
+  },
+  {
+    title: "Scalable Architecture for Growing Dating Communities",
+    description:
+      "A growing dating platform brings increasing demands on profile discovery, messaging, media storage, notifications, and real-time interactions. We build scalable back-end systems, API integrations, cloud infrastructure, and database architecture that can support expanding user bases and increasing activity without requiring a complete rebuild as your platform evolves.",
+  },
+  {
+    title: "Analytics That Reveal What Users Actually Want",
+    description:
+      "Downloads alone do not tell you whether a dating app is working. We can integrate analytics to track registration completion, profile creation, daily active users, match rates, message response rates, subscription conversions, and user retention. These insights help identify where users drop off, which features generate engagement, and where product improvements can make the biggest difference.",
+  },
+  {
+    title: "Development Support From MVP to Market Expansion",
+    description:
+      "Whether you're entering the dating industry with an MVP or expanding an existing platform, we support the complete development lifecycle. Our services cover product discovery, feature planning, UI/UX design, native or cross-platform app development, matchmaking integration, quality assurance, app store deployment, and ongoing maintenance. As your user base grows, we can help introduce new features, improve existing functionality, and adapt the platform to changing market demands.",
+  },
+].map((item, i) => ({ ...item, image: imageAt(services, i, "image") }));
+
 // Phone: sirf digits, +, space, -, ( ) — "+" sirf shuru mein
 const sanitizePhone = (value) =>
-  value.replace(/[^\\d+\\s()-]/g, "").replace(/(?!^)\\+/g, "").slice(0, 20);
+  value.replace(/[^\d+\s()-]/g, "").replace(/(?!^)\+/g, "").slice(0, 20);
 
 // 10–15 digits zaroori
 const getPhoneError = (phone) => {
   const value = (phone || "").trim();
   if (!value) return "Phone number is required";
-  const cleaned = value.replace(/[\\s()-]/g, "");
-  if (!/^\\+?\\d+$/.test(cleaned)) return "Phone number can only contain digits";
-  const digits = cleaned.replace(/\\D/g, "");
+  const cleaned = value.replace(/[\s()-]/g, "");
+  if (!/^\+?\d+$/.test(cleaned)) return "Phone number can only contain digits";
+  const digits = cleaned.replace(/\D/g, "");
   if (digits.length < 10) return "Phone number must be at least 10 digits";
   if (digits.length > 15) return "Phone number cannot be more than 15 digits";
-  if (/^(\\d)\\1+$/.test(digits)) return "Enter a valid phone number";
+  if (/^(\d)\1+$/.test(digits)) return "Enter a valid phone number";
   return "";
 };
 
@@ -246,33 +459,25 @@ export default function DatingApp() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7 space-y-6">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-snug bg-linear-to-r from-red-500 via-red-800 to-red-900 bg-clip-text text-transparent">
-                Build a Dating App People
+                Custom Dating App
                 <br className="hidden sm:block" />
-                Actually Fall For
+                Development Company
               </h1>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
-                We build secure, scalable, and genuinely engaging dating applications
-                designed around real human connection. Whether your goal is casual matching,
-                serious relationships, or a completely unique dating experience, our team
-                transforms your idea into a polished digital platform powered by modern
-                technology.
+                Create a dating app that helps users onboard quickly, start conversations
+                without wasting time, and find authentic profiles. At DevApp Grid, launching a
+                dating app takes you beyond profiles on a screen. We help companies and
+                individuals turn a dating app into a convenient way to meet people outside
+                their usual circles and create unforgettable memories.
               </p>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
-                Our experienced developers combine intuitive UI/UX design with reliable
-                backend architecture to create dating platforms that are easy to use and
-                built to scale. From initial product planning and design to development,
-                testing, deployment, and ongoing improvements, we provide complete
-                end-to-end dating app development services.
-              </p>
-
-              <p className="text-base md:text-lg leading-relaxed text-black">
-                With a strong focus on security, performance, and thoughtful functionality,
-                we make sure every feature serves a clear purpose. Whether you're launching a
-                new dating startup or expanding an existing platform, DevApp Grid helps you build
-                an application designed to encourage meaningful connections while supporting
-                long-term growth.
+                If you are planning to start a matchmaking business or a people-centered
+                dating platform, we handle the backend and technical work needed to bring your
+                product to the digital market and make it stand out. From product preparation
+                to couple matching and an artistic, loving interface, we design and develop
+                around your business model’s needs.
               </p>
               <ul className="mt-8 space-y-5 text-lg">
                 <li className="flex items-center gap-1 mb-2">
@@ -486,33 +691,25 @@ export default function DatingApp() {
         </section>
         <section className="py-12 px-4 max-w-6xl mx-auto font-sans text-center text-black">
           <h2 className="text-2xl md:text-4xl font-extrabold text-black mb-6">
-            Why DevApp Grid for Custom Dating App Development in the USA
+            Why Choose DevApp Grid for Custom Dating App Development in the USA?
           </h2>
 
           <div className="space-y-6 text-sm md:text-base leading-relaxed  max-w-6xl mx-auto mb-10">
             <p>
-              Every dating app has a different purpose, audience, and business model.
-              At DevApp Grid, we build custom dating applications around your specific goals,
-              user behavior, and growth strategy. From UI/UX design and development to
-              testing and deployment, we focus on creating a secure, polished, and
-              reliable experience across both Android and iOS.
+              Picking a dating app development company in Los Angeles is one of the first
+              major decisions you will make. You have to launch your own dating app in a
+              competitive market where many dating apps already exist. Because of that, you
+              need more than just a team.
             </p>
 
             <p>
-              Our agile development approach keeps the process transparent while giving
-              your platform the flexibility to evolve. We can integrate advanced
-              capabilities such as AI-powered matchmaking, location-based discovery,
-              real-time notifications, voice and video chat, text messaging, profile
-              verification, and secure media sharing to create a more engaging and
-              trustworthy experience.
-            </p>
-
-            <p>
-              Whether you're launching a dating startup from scratch or scaling an
-              existing platform, our team focuses on clean architecture, thoughtful
-              design, strong security, and scalable technology. We prioritize efficient
-              development without cutting corners on code quality or testing, helping you
-              create a dating platform that users can trust and keep coming back to.
+              At DevApp Grid, our skilled developers approach custom dating app development
+              by starting with the decisions behind your application. We work with you to
+              define how people will join, what verification they will need, and what
+              information they’ll use to find compatible people. This gives development a
+              clear direction before individual screens and functions start taking shape.
+              Let’s build your dating app the right way with the best dating app development
+              company.
             </p>
           </div>
           <div className="w-full overflow-hidden ">
@@ -531,16 +728,17 @@ export default function DatingApp() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
             <div className="flex flex-col gap-y-6">
               <h2 className="text-2xl lg:text-3xl font-extrabold text-black leading-snug">
-                On-Demand Dating App Development Solutions We Offer
+                Dating App Development Solutions for Different Audiences and Business Models
               </h2>
               <p className="text-sm md:text-base  leading-relaxed">
-                We offer on-demand dating app solutions customized to diverse
-                audiences and their relationship goals. We are not just app
-                developers; we act as your trusted technology partner to build
-                an app that stands out in a highly competitive market.
+                A dating app should be designed properly, from a quick introduction to serving
+                each community’s specific expectations around relationships, lifestyles, and
+                shared interests. We design custom dating applications around the needs of
+                each platform. Not every platform works on the same idea of compatibility, so
+                here are the types of dating applications we offer.
               </p>
               <div className="flex flex-col gap-y-5">
-                {datingSolutions.map((item, index) => (
+                {solutions.map((item, index) => (
                   <div key={index} className="flex items-start gap-2.5">
                     <span className="text-black font-bold text-lg leading-snug shrink-0">
                       &#8250;
@@ -601,7 +799,7 @@ export default function DatingApp() {
                 clickable: true,
               }}
             >
-              {slides.map((slide) => (
+              {featureSlides.map((slide) => (
                 <SwiperSlide key={slide.id}>
                   <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 mb-10 px-5">
                     <div className="w-full lg:w-1/2">
@@ -642,7 +840,7 @@ export default function DatingApp() {
           </div>
         </section>
         <section className="w-full max-w-7xl mx-auto px-4 py-12 md:py-16 space-y-16 md:space-y-24">
-          {ServiceSectionData.map((item, index) => {
+          {serviceSections.map((item, index) => {
             const isEven = index % 2 === 0;
 
             return (
@@ -920,57 +1118,55 @@ export default function DatingApp() {
               </h2>
 
               <p className="text-sm md:text-base  leading-relaxed">
-                As a leading dating app development company in the USA, we bring
-                top-tier talent and years of hands-on experience to every project,
-                delivering cutting-edge dating app solutions built to perform. We
-                specialize in crafting modern, feature-rich dating apps that stand out
-                in a crowded market and stay true to your brand&apos;s vision.
+                DevApp Grid offers some of the top dating app development solutions in Los
+                Angeles, delivered by professional developers. Dating is not a monolithic
+                category, so we go beyond a swipe left/right interface to win members. With
+                our dating apps, you get the entire spectrum of relationship and social logic,
+                retention dynamics, monetization mechanics, and unique product and couple
+                logic.
               </p>
 
               <p className="text-sm md:text-base  leading-relaxed">
-                Our experienced developers study user behavior and industry trends before
-                a single line of code gets written. We combine strong functionality with
-                fresh innovation to create seamless, intuitive, and genuinely engaging
-                experiences for every user.
+                Our developers follow a structured delivery methodology shaped by many years
+                of delivering apps in a competitive consumer market. We turn every concept
+                into a smooth operational feature, such as proximity-based matching, profile
+                prompts, subscription-based membership, and profile boosts.
               </p>
 
               <p className="text-sm md:text-base  leading-relaxed">
-                Partner with the best custom dating app developers in the USA and get a
-                secure, scalable platform built around your users. Whether you&apos;re
-                starting from scratch or scaling an existing app, we deliver tailored
-                solutions designed to improve performance, strengthen user engagement,
-                and help your dating platform compete effectively in the market.
+                If you want swipe-based matchmaking, proximity-based matching, niche dating,
+                real-time chat, and advanced discovery filters in your app, just reach out to
+                us. We have professionals who can do this without delaying your deadline.
               </p>
             </div>
           </div>
 
           <div className="text-center max-w-6xl mx-auto space-y-6">
             <h2 className="text-2xl md:text-3xl font-extrabold text-black">
-              Cost To Hire a Custom Dating App Development Company
+              What Goes Into the Cost of Hiring a Dating App Development Company Like DevApp
+              Grid?
             </h2>
 
             <div className="space-y-4 text-sm md:text-base  leading-relaxed">
               <p>
-                Dating app development costs vary based on several factors, including
-                app complexity, feature set, platform choice (Android, iOS, or both),
-                and your chosen tech stack. Adding AI or AR integration will increase
-                the investment. Custom UI/UX design, backend scalability, and advanced
-                privacy and security measures can also add to the cost, as these
-                require deeper engineering effort.
+                Your investment depends on how your product will operate, how it will attract
+                members, and how it will generate revenue. We build many categories of dating
+                applications, and the cost depends on their specifications. A swipe-based
+                matchmaking app and an exclusive members-only dating app are priced
+                differently.
               </p>
 
               <p>
-                We offer flexible engagement models built for startups, mid-sized
-                businesses, and enterprise clients alike. Our pricing is transparent,
-                competitive, and value-driven, so you can choose the model that fits
-                your business needs and development requirements.
+                Your monetization strategy also affects the cost. The most important
+                consideration is how much of the experience you want to customize and own.
+                Identity checks, location-oriented discovery, and third-party video calling
+                services can each require different integrations and development work.
               </p>
 
               <p>
-                Our custom dating app development solutions are designed around your
-                specific business goals. We&apos;re committed to delivering a secure,
-                high-performing, and user-friendly dating platform on budget, without
-                ever compromising on quality.
+                If you plan to launch a dating app, fill out our form and tell us what kind of
+                app you require. We’ll help you identify the launch essentials, plan what
+                comes next, and give you a budget-friendly quote according to your needs.
               </p>
             </div>
             <div className="pt-2">
@@ -999,9 +1195,10 @@ export default function DatingApp() {
                 Endeavors That Make Us Proud
               </h2>
               <p className="text-sm md:text-base  max-w-6xl mx-auto leading-relaxed">
-                DevApp Grid has earned great feedback for building dating and
-                social apps that are unique and user-centric. Here are some of
-                the projects we are most proud of.
+                DevApp Grid has already carved out its own space in the market. Now it’s your
+                turn to take your business to the next level with the best dating app
+                development company in Los Angeles. Take a look at other best-selling projects
+                that we are proud of.
               </p>
             </div>
           </div>
@@ -1024,13 +1221,15 @@ export default function DatingApp() {
             className="portfolio-slider"
             loop={true}
           >
-            {portfolioSlides.map((slide, index) => (
+            {projects.map((slide, index) => (
               <SwiperSlide key={index} className="h-auto!">
                 <div className="bg-red-50 px-4 sm:px-6 md:px-12 py-8 sm:py-10 h-full flex flex-col justify-between">
                   <div>
-                    <h2 className="text-xl sm:text-2xl md:text-4xl font-bold text-center mb-6 sm:mb-10">
-                      {slide.heading}
-                    </h2>
+                    {slide.heading && (
+                      <h2 className="text-xl sm:text-2xl md:text-4xl font-bold text-center mb-6 sm:mb-10">
+                        {slide.heading}
+                      </h2>
+                    )}
 
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-center">
                       <div>
@@ -1078,12 +1277,14 @@ export default function DatingApp() {
                       </div>
 
                       <div className="flex justify-center">
-                        <Image
-                          src={slide.image}
-                          alt={slide.title}
-                          width={1200}
-                          height={800}
-                        />
+                        {slide.image && (
+                          <Image
+                            src={slide.image}
+                            alt={slide.title}
+                            width={1200}
+                            height={800}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -1096,11 +1297,12 @@ export default function DatingApp() {
           <div className="bg-red-50 p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="max-w-2xl space-y-3">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-black leading-tight">
-                See How We Turn Your Idea Into an Innovative Product
+                More Than Profiles and Swipes. See Our Dating App Projects.
               </h2>
               <p className="text-black text-sm md:text-base leading-relaxed">
-                Our portfolio shows why businesses across the USA trust us as
-                one of the best dating app development companies.
+                Every dating platform has its own way of helping people meet. Get a closer
+                look at our portfolio to see the different matchmaking experiences, discovery
+                features, and communication tools we’ve developed.
               </p>
             </div>
 
@@ -1116,11 +1318,12 @@ export default function DatingApp() {
 
         <div className="text-center max-w-4xl mx-auto space-y-4 mt-4 px-5">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-black">
-            Technologies We Use
+            The Tech Stack Behind Modern Dating Platforms
           </h2>
           <p className="text-black text-sm md:text-base leading-relaxed">
-            We use modern, proven technologies to build dating apps that are
-            fast, secure, and ready to scale as your community grows.
+            You don’t have to worry about the technology. We choose the development
+            frameworks, APIs, cloud-based services, and modern databases that keep your
+            dating platform running smoothly.
           </p>
         </div>
         <section className="py-16">
@@ -1254,13 +1457,12 @@ export default function DatingApp() {
         <section>
           <div className="text-center max-w-5xl mx-auto space-y-5 mt-15 mb-10 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-2xl font-extrabold text-black">
-              Offshore Web, Mobile & Software Development Company
+              Offshore Web, Software, and Mobile Development Company
             </h2>
             <p>
-              DevApp Grid is a leading software development company with over 7
-              years of experience. Over the years, our team has completed more
-              than 1,500 projects for companies of every size, offering flexible
-              solutions and real business value.
+              DevApp Grid is the best mobile application development company in Los Angeles,
+              with over 10 years of experience and a wide variety of successful applications
+              and software services.
             </p>
           </div>
         </section>
@@ -1300,12 +1502,13 @@ export default function DatingApp() {
         <section>
           <div className="text-center max-w-5xl mx-auto space-y-5 mt-10 mb-10 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-2xl font-extrabold text-black">
-              Industries We Serve
+              Industries We Cater To
             </h2>
             <p>
-              Beyond dating apps, our app development services extend across many
-              industries, offering advanced features, modern technology stacks,
-              and high-quality performance.
+              With years of experience and a diverse portfolio of applications across
+              different industries, we haven’t limited ourselves to just one sector. Our
+              journey has taken us beyond industry boundaries, allowing us to develop
+              solutions for businesses with different goals, challenges, and requirements.
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-1 mt-8 sm:mt-12">
@@ -1345,21 +1548,20 @@ export default function DatingApp() {
         <section>
           <div className="text-center max-w-6xl mx-auto space-y-4 mt-15 px-5">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-black">
-              Why Choose Us for Dating App Development
+              Why Choose Us for Dating App Development?
             </h2>
             <p className="text-black text-sm md:text-base leading-relaxed">
-              Building a dating app takes more than matching algorithms and messaging features.
-              It requires a deep understanding of human behavior, privacy, trust, engagement,
-              and the moments that turn a simple match into a meaningful connection. We combine
-              product strategy, thoughtful UX, modern technology, and scalable engineering to create
-              dating platforms that are
-              designed to attract users, earn their trust, and keep them coming back.
+              Our dedicated developers blend dating app development expertise with advanced
+              matchmaking technology, client-focused design, scalable architecture, and
+              security engineering. Launching a dating app in a market dominated by
+              established platforms takes more than chats, swipes, and profiles. Here is
+              what we bring:
             </p>
           </div>
         </section>
         <section className="max-w-7xl mx-auto px-3 sm:px-5 py-10 sm:py-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 sm:gap-6">
-            {services.map((service, index) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            {whyCards.map((service, index) => (
               <div
                 key={index}
                 className="border border-gray-200 p-6 sm:p-8 transition-all duration-300 hover:border-red-600 hover:shadow-lg"

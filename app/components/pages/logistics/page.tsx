@@ -306,10 +306,10 @@ export default function Logistic() {
     {
       title: "Advanced Driving Features Designed for Modern Fleet Management",
       description:
-        "Don’t be confused about the next stop, routes, and delivery information. We get it. With our app, drivers can easily track down information, add trip details, and access everything they need in one place. Here’s what you get:",
+        "Don’t need to be confused about the next stop, routes, and delivery information. We get it, with our app easily tracking down information, putting trip details, and accessing all the things easily. Let’s see what you get",
       points: [
         "Automated delivery status updates",
-        "Driver activity alerts and notifications",
+        "Driver activities alerts/notifications",
         "Live route monitoring and trip monitoring",
         "Integrated GPS navigation",
         "Shipment and delivery tracking",
@@ -318,11 +318,11 @@ export default function Logistic() {
     {
       title: "Take Your Logistics App Across Different Countries",
       description:
-        "With our service, you can incorporate localization options into a single unified platform, from region-specific language settings to a fully translated interface. These include:",
+        "With our service, you can incorporate a localization option into a single unified platform. From targeted region language setting to translated interface. Followings are:",
       points: [
         "Expand your business into new regions",
-        "Support for international and local languages",
-        "User-selected language settings",
+        "Support international and local languages",
+        "User selected language settings",
         "Customized local app menus, navigation, and labels",
         "Translated API integration",
       ],
@@ -330,22 +330,22 @@ export default function Logistic() {
     {
       title: "Keep in Contact With Real-Time Driver Communication",
       description:
-        "For a better logistics experience, good communication tools are essential. When a delivery issue requires attention, people should have an easy and clear way to reach the right contact. DevApp Grid’s expert logistics developers can incorporate the following options according to your requirements:",
+        "For a better logistics experience, good communication tools are most important. When a delivery issue requires attention, a person should have an easy and clear way to reach the correct contact. DevApp Grid’s expert logistics developers can incorporate the following options according to your requirements, such as:",
       points: [
         "Configurable support availability and contact options",
-        "Video calling and in-app voice options",
-        "Image and document attachment support",
+        "Video calling and in-app voice option",
+        "Image and documentation attachments support",
         "Customer enquiry and support chat",
       ],
     },
     {
       title: "Automated Trip Logging for Complete Visibility",
       description:
-        "Your business has to manage more than deliveries at a time. Route planning, shipment records and tracking, and dispatch decisions all influence how efficiently your business runs. We develop logistics applications with practical tools that help your business:",
+        "Your business has to manage more than deliveries at a time. Route planning, shipment records/tracking, and dispatch decisions all influence the business's running efficiency. We develop logistics applications with practical tools that help your business such as:",
       points: [
         "Support business expansion",
-        "Plan routes more efficiently",
-        "Keep shipment records accessible",
+        "Manage route more feasibly",
+        "Keep the shipment record accessible",
         "Integrate and connect your existing systems",
       ],
     },
@@ -356,7 +356,7 @@ export default function Logistic() {
     {
       title: "Improve Your Business Performance with DevApp Grid",
       description:
-        "DevApp Grid helps businesses digitize their operations with smart logistics app development and scalable solutions designed for modern transportation and an intelligent supply chain ecosystem.",
+        "DevApp Grid supports businesses to digitize their operations with smart logistics app development and scalable solutions designed for modern transportation and an intelligent supply chain ecosystem.",
       features: [
         "Post-launch support",
         "Cross-platform development",
@@ -369,10 +369,10 @@ export default function Logistic() {
     {
       title: "Smart Logistics App Development Solutions to Optimize Your Operations",
       description:
-        "DevApp Grid’s logistics app development solutions are customized to take the hassle out of the daily management and operational challenges that businesses face. Our services are cost-effective, boost your work efficiency, and integrate smoothly with your existing systems.",
+        "DevApp Grid logistics app development solutions are customised to provide you with a solution to the hassle of daily challenges that business faces on their management and operations. Our services are completely cost-effective, boost your work efficiency, and integrate smoothly with your existing systems.",
       features: [
-        "Fast integration with TMS and RFID platforms",
-        "Enhanced customer satisfaction",
+        "Fast integration with TMS and RFID platform",
+        "Enhance the customer satisfaction rate",
         "AI automation integration",
         "Ongoing support and maintenance",
         "Live tracking system",
@@ -402,18 +402,18 @@ export default function Logistic() {
               </h1>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
-                DevApp Grid is a top-ranking logistics app development company in
-                Los Angeles that creates custom applications for fleet operations,
-                freight operators, distributors, and transportation providers, because
-                managing deliveries, shipments, warehouse activities, and vehicles
-                across different areas and countries needs more than spreadsheet
-                documentation and data gathering.
+                DevApp Grid is a top-ranking logistics app development company in Los
+                Angeles that creates custom applications for fleet operations, freight
+                operators, distributors, and transportation providers. Because managing
+                deliveries, shipments, warehouse activities, and vehicles across different
+                areas and countries needs more than spreadsheet documentation and data
+                gathering.
               </p>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
                 We have skilled logistics app developers who build intuitive delivery
-                tracking apps that ease your daily operations. With our app, you can plan
-                your daily logistics operations and get a clear view of what is
+                tracking apps that ease your daily operations. From our app, you can plan
+                your daily logistics operations, giving a business a clear view of what is
                 happening at each stage of the delivery process.
               </p>
 
@@ -622,16 +622,16 @@ export default function Logistic() {
             <div className="space-y-4 text-sm md:text-base text-black leading-relaxed text-center px-5">
               <p>
                 Since 2018, we have delivered more than 20 logistics apps. We know how
-                difficult it is to manage different delivery schedules and regional
-                requirements, meet customer expectations, and track every delivery. But
-                not anymore. With our logistics applications, you can handle it all
-                without the hassle.
+                difficult it is to manage different delivery schedules, regional
+                requirements, fulfill customer expectations, and track all the deliveries.
+                But not now, With our logistics applications, handle all the things and
+                hassle your work.
               </p>
 
               <p>
-                Our professional team supports businesses that need technology and
-                advanced applications for local and international delivery networks,
-                real-time shipment tracking, and AI-based route optimization systems.
+                Our professional team supports businesses that need technology and advanced
+                applications for local/international delivery networks and real-time
+                shipment tracking, as well as AI-based route optimization systems.
               </p>
             </div>
           </div>
@@ -655,12 +655,12 @@ export default function Logistic() {
               </h2>
 
               <p className="text-sm md:text-base text-black max-w-4xl mx-auto leading-relaxed px-5">
-                Not all logistics firms manage deliveries, vehicles, and orders in the
-                same way. While a freight operator would concentrate on cargo movement,
-                documentation, and shipment visibility, a courier business might have
-                to allocate hundreds of deliveries every day. DevApp Grid offers custom
-                logistics app development according to each company&apos;s needs and
-                procedures. Our logistics applications can support:
+                Not all logistics firms manage deliveries, cars, and orders in the same
+                manner. While a freight operator would concentrate on cargo movement,
+                documentation, and shipment visibility, a courier business might have to
+                allocate hundreds of daily deliveries. DevApp Grid offers custom logistics
+                app development according to each company&apos;s needs and procedures. Our
+                logistics applications can support:
               </p>
             </div>
 

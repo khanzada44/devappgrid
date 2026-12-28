@@ -14,7 +14,6 @@ import { submitContactForm } from "@/services/send-call-request";
 
 import {
   healthcareFeatures,
-  healthcareBenefits,
   slides,
   caseStudies,
   technologies,
@@ -34,6 +33,132 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { useRouter } from "next/navigation";
+
+// Images ../healthcare/data se aati hain, text yahan hai
+const imageAt = (list, i) => list[i % list.length]?.image;
+
+const appFeatures = [
+  {
+    title: "A Solution Tailored to Your Business Niche",
+    description:
+      "Medical apps should be much more than cool-looking apps. They must handle sensitive information safely, include the features doctors need, and let patients and medical specialists interact within the app. Our healthcare app services take into account your business model, target users, and other factors.",
+  },
+  {
+    title: "Healthcare App Development Based on Your Specialty",
+    description:
+      "Each healthcare company operates in its own way. That is why we study your medical specialty, workflow, target users, and other aspects of your business before starting development. This helps the application meet your requirements.",
+  },
+  {
+    title: "Care When People Need It",
+    description:
+      "We bring care closer to where people are and make it easy to reach from a phone. A person can review health details, monitor a condition, talk with a care worker, and get help when it counts, with no fuss along the way.",
+  },
+  {
+    title: "Easy to Use, Works Well Every Time",
+    description:
+      "A health app should feel simple, even when what runs it is not. We build clear screens with quick responses and use development practices that keep things running smoothly on the devices we support.",
+  },
+  {
+    title: "Secure Payments & Sensitive Information",
+    description:
+      "Privacy is key when it comes to health technology. We protect patients’ private data and secure payment processes with data encryption, authentication, and access control, so that only authorized individuals can reach sensitive information.",
+  },
+  {
+    title: "Healthcare Branding & Business Growth",
+    description:
+      "Your healthcare technology can be more than an efficient solution. It can also build your reputation in the healthcare market. We offer branded solutions for healthcare professionals, pharmaceutical companies, medical corporations, and other organizations in the industry to strengthen their reputation and digital engagement.",
+  },
+];
+
+const solutionSlides = [
+  {
+    title: "Doctor’s Compliance",
+    description:
+      "Our custom mobility consultation helps improve doctors’ productivity in all respects. Our healthcare app integration helps the doctors at your clinic provide better, more personalized care to your patients.",
+    points: [
+      "Mobile app that enhances patient engagement",
+      "More precise monitoring of the treatment process",
+      "Improved data security",
+      "Efficient disease management",
+    ],
+  },
+  {
+    title: "Improved Patient Participation",
+    description:
+      "eHealth application development in Los Angeles is driving innovation in how patients participate by making mobile care management easier. Better communication between patient and physician supports more accurate diagnosis. A practical app lets patients monitor their condition and get guidance from an expert whenever needed.",
+    points: [
+      "Patient participation whenever and wherever needed",
+      "Simplified activity monitoring",
+      "Easier prescription analysis",
+      "Patient monitoring systems",
+    ],
+  },
+  {
+    title: "Simplified Healthcare Administration",
+    description:
+      "We create healthcare apps that simplify routine administrative tasks like managing prescriptions. Pharmaceutical firms, drug suppliers, and healthcare organizations benefit from software tools that make it easier to maintain organizational information and handle important operations.",
+    points: [
+      "Customized prescription features that make prescription information easy to access and manage according to each user’s needs",
+      "A healthcare information management system that lets you manage all of your medical records from one place",
+    ],
+  },
+  {
+    title: "Improved Hospital Administration",
+    description:
+      "Use healthcare apps tailored to your hospital’s day-to-day operations to streamline clinical and administrative tasks. From keeping patient data to managing the medical team, our solutions reduce repetitive tasks, support coordination between departments, and give staff access to critical information.",
+    points: [
+      "Electronic Medical Records: Store patient records safely in an electronic format that authorized staff can easily access, view, edit, and manage.",
+      "Electronic Health Information: Keep all patient data in one location so authorized medical personnel can access it whenever they need to.",
+      "Clinical Decision Support: Give medical teams useful tools and relevant digital data so they can evaluate cases and make informed clinical decisions.",
+      "Healthcare Communication Systems: Keep physicians, nurses, hospital departments, and patients in touch with platforms for information sharing and care coordination.",
+      "Medical Imaging & Data: Make it simpler to store, arrange, and retrieve medical images and associated patient data while keeping them accessible to authorized teams.",
+    ],
+  },
+].map((item, i) => ({ ...item, id: i + 1, image: imageAt(slides, i) }));
+
+const whyCards = [
+  {
+    title: "Data Protection",
+    description:
+      "We build every app with data protection at its foundation. This helps guard against growing malware and cybercrime threats while keeping pace with new healthcare technology.",
+  },
+  {
+    title: "Agile Development",
+    description:
+      "DevApp Grid has a strong focus on client relationships and efficient delivery. We also supply documentation for ongoing training and support.",
+  },
+  {
+    title: "Clear Communication",
+    description:
+      "We keep clients informed at every single stage. Our approach is scalable, flexible, and cost-friendly, and we stay connected to your needs every step of the way.",
+  },
+  {
+    title: "Dedicated Development Teams",
+    description:
+      "Our skilled professionals bring experience to every project and make sure every client enjoys a reliable journey from start to finish.",
+  },
+  {
+    title: "Timely Delivery",
+    description:
+      "We take deadlines very seriously and work to finish each project within the agreed time frame. Our team keeps the development process organized so you know what to expect and can move forward with confidence.",
+  },
+  {
+    title: "Quality All the Way",
+    description:
+      "Our team cares about every aspect of development, from the initial planning to the final product. We make sure your solution meets your requirements and is ready for its target audience.",
+  },
+  {
+    title: "Development Within Your Budget",
+    description:
+      "We build solutions that fit your business needs and budget so you get the right value for your investment. We keep development costs reasonable without compromising the quality and functionality your project deserves.",
+  },
+  {
+    title: "Ongoing Technical Support",
+    description:
+      "Our team is here to help with any technical questions or issues that may arise. We also provide reliable support to keep your application running smoothly and help your business avoid unnecessary disruptions.",
+  },
+].map((item, i) => ({ ...item, image: imageAt(services, i) }));
+
 // Phone: sirf digits, +, space, -, ( ) — "+" sirf shuru mein
 const sanitizePhone = (value) =>
   value.replace(/[^\d+\s()-]/g, "").replace(/(?!^)\+/g, "").slice(0, 20);
@@ -269,37 +394,37 @@ export default function HealthcarePage() {
           <div className="max-w-7xl mx-auto px-4">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
               <div>
-                <p className="text-lg text-black">USA's Top-Notch</p>
+                <p className="text-lg text-black">Los Angeles’ Top-Notch</p>
                 <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-snug bg-linear-to-r from-red-500 via-red-800 to-red-900 bg-clip-text text-transparent">
                   Healthcare App
                   <br className="hidden sm:block" />
-                  Development Company USA
+                  Development Company in Los Angeles
                 </h1>
                 <h2 className="mt-8 text-2xl font-bold leading-snug">
-                  Digital Solutions Built Around Modern Healthcare
+                  Digital Technologies Tailored to Modern Healthcare
                 </h2>
 
                 <p className="mt-6 text-black leading-8 text-lg">
-                  Healthcare is becoming more connected, mobile, and patient-driven. We help hospitals,
-                  clinics, medical practices, and health-tech companies turn this shift into practical
-                  digital products that simplify care and improve everyday healthcare experiences.
-                  Our healthcare app development services cover everything from patient-facing
-                  apps and telehealth platforms to clinical workflows and connected health solutions.
-                  We combine healthcare expertise, intuitive UX,
-                  and modern technology to build products around real-world needs, not generic templates.
+                  Healthcare is shifting toward patient-centered, mobile, and network-based
+                  care. We help you turn this shift into valuable digital technologies that make
+                  treatment easier and improve the healthcare experience. Our healthcare
+                  application development services cover clinical workflows, telehealth
+                  applications, patient-facing apps, and other connected health technologies. We
+                  tailor every solution to your needs using healthcare knowledge, user-friendly
+                  UX, and state-of-the-art technology.
                 </p>
 
                 <ul className="mt-8 space-y-5 text-lg">
                   <li className="flex items-center gap-1 mb-2">
                     <ChevronRight size={17} />
-                    45-Minute Free Consultation
+                    Free 45-Minute Consultation
                   </li>
                   <li className="flex items-center gap-1 mb-2">
-                    <ChevronRight size={17} />Confidential From Day One
+                    <ChevronRight size={17} />Confidential From the Get-Go
                   </li>
                   <li className="flex items-center gap-1 mb-2">
                     <ChevronRight size={17} />
-                    Detailed Feature Blueprint
+                    Comprehensive Feature Plan
                   </li>
                 </ul>
 
@@ -500,37 +625,35 @@ export default function HealthcarePage() {
           <div className="max-w-6xl mx-auto px-4">
             {/* Top Heading */}
             <h2 className="md:text-5xl text-center leading-tight text-3xl font-bold text-[29px] ">
-              Healthcare Mobile App Development Company for Modern Healthcare Solutions
+              Healthcare Mobile App Development Company for Contemporary Healthcare
+              Solutions
 
             </h2>
 
             {/* Top Content */}
             <div className="mt-8 space-y-6 text-center md:text-lg leading-8 ">
               <p className="m-0 text-[20px] font-normal  text-black">
-                Make healthcare more connected, accessible, and responsive with a mobile solution
-                built around the people who use it. We develop healthcare applications that bring patients,
-                physicians, care teams, and medical information closer together
-                helping reduce communication gaps and create a more coordinated care experience.
+                With a mobile solution designed with its users in mind, healthcare can become
+                more responsive, connected, and accessible. We create healthcare applications
+                that facilitate communication between patients, doctors, and care teams and
+                give them access to medical data, resulting in better-coordinated treatment.
               </p>
               <p className="m-0">
-                Our healthcare app development services cover the complete product lifecycle,
-                from strategy and UI/UX design to development, integration, testing, deployment,
-                and ongoing support. We build custom solutions for hospitals, clinics, medical
-                practices, and medtech companies, including appointment scheduling, telemedicine,
-                remote patient monitoring, EHR platforms, and patient engagement applications.
+                From strategy and UI/UX design to development, integration, testing,
+                deployment, and continuing support, our healthcare app development services
+                encompass the whole product lifecycle. We create specialized solutions, such
+                as appointment scheduling, telemedicine, remote patient monitoring, EHR
+                platforms, and patient engagement apps, for hospitals, clinics, medical
+                practices, and medtech firms.
 
               </p>
-              <br />
               <p className="m-0">
-                {" "}
-                Security and interoperability remain central to every healthcare product we develop.
-                Our team can integrate applications with existing healthcare ecosystems and support
-                standards such as HL7 and FHIR, while
-                designing with applicable privacy and security requirements such as HIPAA and GDPR in mind.
-              </p>
-              <p>
-                The result is more than a mobile application. It's a digital healthcare solution designed to streamline operations, improve access to information,
-                strengthen patient engagement, and create a foundation for smarter healthcare delivery.
+                We design our healthcare products to be secure and compatible. We can
+                integrate applications with your existing healthcare ecosystem while taking
+                into account HIPAA, GDPR, and other privacy and security standards. The result
+                is more than just a smartphone app. Our main objectives are stronger patient
+                engagement, better access to information, operational effectiveness, and
+                intelligent healthcare delivery.
               </p>
             </div>
             <div className="mt-12">
@@ -573,11 +696,11 @@ export default function HealthcarePage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
               <div>
                 <h2 className="text-2xl md:text-3xl font-bold leading-tight">
-                  Explore the Standout Features of Our Healthcare App Development Solutions
+                  Key Features of Our Healthcare App Development Solutions
                 </h2>
 
                 <ul className="mt-8 space-y-6">
-                  {healthcareBenefits.map((item, index) => (
+                  {appFeatures.map((item, index) => (
                     <li key={index} className="flex gap-1 mb-1">
                       <span className="text-[#184A8B] font-bold">
                         <ChevronRight size={14} className="mt-1 shrink-0" />
@@ -642,14 +765,15 @@ export default function HealthcarePage() {
         </section>
         <section className="py-10">
           <h2 className="text-center leading-tight text-2xl font-bold text-[30px] mb-2.5 px-5">
-            Our Healthcare App Development Solutions
+            Our Healthcare Application Development Solutions
           </h2>
           <p className="text-[20px] text-center px-5">
-            Healthcare deserves technology that improves the experience on both sides of care.
-            We build digital healthcare solutions that help providers replace fragmented
-            processes with connected workflows, easier information access, and more efficient
-            patient services. Our goal is to help healthcare organizations use mobility
-            and automation to make everyday care more organized, responsive, and patient-focused.
+            The healthcare industry needs solutions that improve the experience for
+            everyone involved in it. We offer digital health solutions that help providers
+            connect their processes, make information easier to access, and deliver
+            patient services more efficiently. Our aim is to help healthcare organizations
+            use mobility and automation to make their everyday operations more organized,
+            responsive, and patient-centric.
           </p>
         </section>
         <section className="py-10">
@@ -678,7 +802,7 @@ export default function HealthcarePage() {
                 clickable: true,
               }}
             >
-              {slides.map((slide) => (
+              {solutionSlides.map((slide) => (
                 <SwiperSlide key={slide.id}>
                   <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 mb-10 px-5">
                     {/* Image */}
@@ -706,7 +830,7 @@ export default function HealthcarePage() {
                             key={index}
                             className="flex gap-3 items-baseline"
                           >
-                            <ChevronRight size={22} />
+                            <ChevronRight size={22} className="shrink-0" />
                             <span>{point}</span>
                           </div>
                         ))}
@@ -721,13 +845,14 @@ export default function HealthcarePage() {
         <section>
           <div className="max-w-4xl mx-auto px-4 py-10">
             <h2 className="text-center leading-tight font-bold text-[30px] mb-2.5">
-              Advantages of Adopting Healthcare App Solutions
+              Advantages of Using Healthcare App-Based Solutions
             </h2>
             <p className="text-center text-black text-base max-w-3xl mx-auto mb-8">
-              Healthcare apps are reshaping the way patients, physicians, and care teams connect,
-              communicate, and manage care. By bringing essential healthcare services, patient information,
-              and digital communication into one connected environment,
-              mobile solutions can help providers deliver faster, more coordinated, and patient-focused care.
+              Healthcare applications are revolutionizing the ways in which physicians and
+              patients interact, communicate, and oversee treatment. By combining essential
+              healthcare functions, patient data, and electronic communication in a single
+              connected environment, mobile technology can help providers offer quicker,
+              more efficient, and more patient-centered treatment.
             </p>
 
             <div className="flex flex-col lg:flex-row gap-6 text-black">
@@ -735,19 +860,19 @@ export default function HealthcarePage() {
                 <p className="flex items-start gap-2">
                   <ChevronRight size={14} className="mt-1 shrink-0 " />
                   <span>
-                    <strong>Faster Diagnosis & Treatment:</strong>
-                    Give healthcare professionals quicker access to relevant patient information, helping them make
-                    informed decisions and begin appropriate treatment without unnecessary delays.
+                    <strong>Timely Diagnosis & Treatment:</strong>{" "}
+                    Give medical practitioners access to vital patient information, making it
+                    easier to reach decisions and start treatment as soon as possible.
                   </span>
                 </p>
 
                 <p className="flex items-start gap-2">
                   <ChevronRight size={14} className="mt-1 shrink-0" />
                   <span>
-                    <strong>Better Doctor-Patient Engagement:</strong>
-                    Create convenient digital touchpoints between patients and healthcare providers,
-                    making communication easier
-                    and helping patients stay more involved throughout their treatment journey.
+                    <strong>Improved Physician-Patient Communication:</strong>{" "}
+                    Establish easy-to-use digital touchpoints between patients and healthcare
+                    professionals to facilitate communication and encourage patient participation
+                    throughout the course of therapy.
                   </span>
                 </p>
               </div>
@@ -756,19 +881,21 @@ export default function HealthcarePage() {
                 <p className="flex items-start gap-2">
                   <ChevronRight size={14} className="mt-1 shrink-0" />
                   <span>
-                    <strong>Real-Time Support for Care Teams:</strong>
-                    Enable healthcare professionals to access and share critical information when it matters most, helping streamline hospital workflows, reduce communication gaps, and minimize avoidable errors.
-
+                    <strong>Real-Time Support for Care Teams:</strong>{" "}
+                    Reduce communication gaps, minimize preventable errors, and optimize hospital
+                    procedures by enabling healthcare personnel to access and exchange vital
+                    information when it counts most.
                   </span>
                 </p>
 
                 <p className="flex items-start gap-2">
                   <ChevronRight size={14} className="mt-1 shrink-0" />
                   <span>
-                    <strong>Continuous Health Monitoring:</strong>
-                    Keep care connected beyond the hospital with tools that support
-                    ongoing patient monitoring. Real-time health information can
-                    help providers recognize important changes earlier and respond more proactively.
+                    <strong>Continuous Health Monitoring:</strong>{" "}
+                    Keep care connected outside of the hospital with systems that provide
+                    continuous patient monitoring. Real-time health information helps healthcare
+                    professionals respond more proactively and identify significant changes
+                    sooner.
                   </span>
                 </p>
               </div>
@@ -779,36 +906,43 @@ export default function HealthcarePage() {
           <div className="flex flex-col-reverse lg:flex-row gap-10 mt-10 px-6">
             {/* Left Content */}
             <div className="w-full lg:w-1/2">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 lg:mb-6">Benefits of Healthcare Mobility Solutions</h2>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 lg:mb-6">Core Benefits of Healthcare Mobility Solutions</h2>
               <p className="text-black leading-7 mb-8">
-                Healthcare mobility solutions connect patients, providers, and critical health data in ways
-                that make care more accessible and operations more efficient. By bringing digital tools,
-                real-time information, and automated workflows together, these solutions help healthcare
-                organizations
-                improve service delivery while creating a more connected patient experience.
+                Healthcare mobility solutions bring patients, healthcare providers, and
+                critical medical data closer together. Through digital technology, current
+                data, and automated procedures, healthcare organizations can operate more
+                effectively while giving patients the chance to stay in touch with their
+                practitioners.
               </p>
 
               <div className="space-y-4">
                 <p className="flex items-start gap-2 text-black">
                   <ChevronRight size={18} className="mt-1 shrink-0" />
-                  <strong>Lower Healthcare Costs:</strong> Automated processes and streamlined workflows can reduce administrative overhead,
-                  minimize inefficiencies,
-                  and help healthcare providers deliver services more effectively.
+                  <span>
+                    <strong>Decreased Healthcare Costs:</strong>{" "}
+                    Automating processes and streamlining workflows can help cut administrative
+                    costs, save time, and enable providers to manage their resources effectively.
+                  </span>
                 </p>
 
                 <p className="flex items-start gap-2 text-black">
                   <ChevronRight size={18} className="mt-1 shrink-0 " />
-                  <strong>Smarter Disease Management:</strong>
-                  Continuous access to relevant patient information enables healthcare teams to monitor conditions more closely, identify changes sooner, and make better-informed care decisions.
+                  <span>
+                    <strong>Improved Health Condition Monitoring:</strong>{" "}
+                    With quick access to patient information, healthcare professionals can better
+                    monitor patients’ conditions, identify changes early, and make better-informed
+                    treatment decisions.
+                  </span>
                 </p>
 
                 <p className="flex items-start gap-2 text-black">
                   <ChevronRight size={18} className="mt-1 shrink-0" />
-                  <strong>More Connected Patient Care:</strong>
-                  Mobile and connected healthcare experiences make it easier for patients to
-                  communicate with providers, access health information, and receive timely
-                  support throughout their care journey.
-
+                  <span>
+                    <strong>More Connected Patient Care:</strong>{" "}
+                    Mobile healthcare apps make it easier for patients to interact with their
+                    providers, access health information, and get the support they need throughout
+                    their treatment journey.
+                  </span>
                 </p>
               </div>
             </div>
@@ -837,13 +971,13 @@ export default function HealthcarePage() {
               />
 
               <h2 className="mt-5 text-2xl sm:text-3xl md:text-4xl font-bold leading-tight">
-                Ready to Build Your Healthcare App?
+                Are You Ready to Develop Your Healthcare App?
               </h2>
 
               <p className="mt-4 text-sm sm:text-base text-black max-w-3xl mx-auto leading-7">
-                Partner with an experienced healthcare app development company
-                in USA to build innovative, compliant, and feature-rich mobile
-                applications.
+                Create innovative, feature-rich, and compliant mobile applications by
+                collaborating with a seasoned healthcare app development company in Los
+                Angeles.
               </p>
 
               {/* Contact Box */}
@@ -870,13 +1004,12 @@ export default function HealthcarePage() {
           <div className="max-w-7xl mx-auto px-4">
             {/* Heading */}
             <h2 className="text-3xl md:text-5xl font-bold text-center">
-              Features of Healthcare App Development
+              Characteristics of Healthcare App Development
             </h2>
 
             <p className="mt-6 max-w-4xl mx-auto text-center text-black text-base md:text-lg leading-8">
-              We craft only top-notch applications that not only help in
-              achieving every healthcare solution but also act as a gateway to
-              new medical opportunities.
+              We develop only high-quality applications that not only help deliver every
+              healthcare solution but also serve as a gateway to new medical opportunities.
             </p>
 
             {/* Cards */}
@@ -953,28 +1086,27 @@ export default function HealthcarePage() {
               </div>
               <div>
                 <h2 className="text-3xl lg:text-[32px] font-bold text-[#111827] leading-tight">
-                  Our Healthcare App Developers are Dedicated to Providing a Seamless Experience
+                  Healthcare App Developers Who Strive to Create the Smoothest Process
                 </h2>
 
                 <p className="mt-8 text-[17px] leading-6 text-black">
-                  Our team of healthcare app developers works around the clock to bring a positive
-                  change to the healthcare industry by strengthening communication and improving accessibility.
-                  Security and ease of use remain our top priorities, and we rely on a tested, well-refined
-                  development
-                  approach that helps clients elevate their outcomes and stand out from competitors.
+                  Our healthcare mobile app developers work day and night to make a positive
+                  change in healthcare by improving communication and access to information.
+                  Security and easy navigation are always our first priorities, and our proven
+                  development methodology helps our clients succeed and compete.
                 </p>
 
                 <p className="mt-8 text-[17px] leading-6 text-black">
-                  Beyond that, our expert engineers specialize in interface design, bug fixing, and enhancing
-                  overall functionality to deliver a smooth user experience. We also integrate AI and other
-                  advanced technologies into our apps to introduce a fresh,
-                  innovative dimension to the healthcare space.
+                  Our engineering experts also take care of the interface, debugging, and
+                  functionality of our applications. In addition, our developers incorporate
+                  artificial intelligence and other modern technologies into our apps to bring
+                  innovation to healthcare.
                 </p>
 
                 <p className="mt-8 text-[17px] leading-6 text-black">
-                  Our core belief is that no patient should feel alone in their journey.
-                  That's why we build apps that keep patients connected to their care teams
-                  around the clock, including when they need help urgently.
+                  We believe that no one should be left alone in the process of treatment.
+                  That’s why we create applications that connect patients with their doctors
+                  24/7.
                 </p>
               </div>
             </div>
@@ -983,21 +1115,22 @@ export default function HealthcarePage() {
         <section>
           <div className="max-w-6xl mx-auto px-5 text-center mt-5 mb-10">
             <h2 className="text-3xl md:text-3xl lg:text-[30px] font-bold leading-tight text-[#111827]">
-              How Much Will It Cost You to Build a Healthcare App Like Other Successful Healthcare Apps Available in the Industry?
+              How Much Would It Cost to Build a Healthcare App Comparable to Other
+              Successful Apps in the Industry?
             </h2>
 
             <p className="mt-8 max-w-5xl mx-auto text-black text-base md:text-lg leading-6">
-              Quality healthcare has become one of the costliest needs worldwide today. As a result,
-              the push toward digital healthcare solutions keeps growing. As a leading mobile app development
-              company in the USA, our experienced developers build strong, reliable digital health platforms.
-              This allows patients to stay connected with their doctors
-              and access consultations remotely, at any time and from anywhere.
+              High-quality healthcare is one of the most costly necessities in the world
+              today. As a result, more people are using digital health solutions. As a
+              mobile app development firm in the USA, we help create trustworthy digital
+              health platforms where patients can communicate with their physicians and
+              receive guidance at any time and from any location.
             </p>
 
             <p className="mt-8 max-w-5xl mx-auto text-black text-base md:text-lg leading-6">
-              That said, to truly serve patients well, the app needs to cover every area
-              they may require assistance including medication tracking, doctor consultations,
-              telehealth features, remote patient monitoring, health check-ups, and more.
+              To truly assist patients, the app must provide everything they could require.
+              This includes telehealth capabilities, remote patient monitoring, prescription
+              tracking, virtual doctor visits, health check-up tools, and more.
             </p>
 
             <p className="mt-8 max-w-5xl mx-auto text-black text-base md:text-lg leading-6">
@@ -1350,16 +1483,16 @@ export default function HealthcarePage() {
         <section>
           <div>
             <h2 className="flex justify-center font-bold text-3xl mb-10 mt-17">
-              Why Choose DevApp Grid?
+              Why DevApp Grid?
             </h2>
             <p className="mt-8 mb-10 max-w-5xl mx-auto text-black text-base md:text-lg leading-6 text-center px-5">
-              As an experienced healthcare app development company, we can help
-              you build the next generation of digital healthcare services.
+              We are a seasoned healthcare app development company that will help you
+              develop the next generation of digital health services.
             </p>
           </div>
           <section className="max-w-7xl mx-auto px-3 sm:px-5 py-10 sm:py-12">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 sm:gap-6">
-              {services.map((service, index) => (
+              {whyCards.map((service, index) => (
                 <div
                   key={index}
                   className="border border-red-200 p-6 sm:p-8 transition-all duration-300 hover:border-red-600 hover:shadow-lg"
