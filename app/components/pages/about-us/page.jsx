@@ -360,7 +360,7 @@ export default function About() {
             </div>
             <div className="mt-12">
               <img
-                src="/images/about/about-us/about-us-DevApp.webp"
+                src="/images/about/about-us/about-us-devapp.webp"
                 alt="DevApp Grid office and team"
                 loading="lazy"
                 width={1200}
